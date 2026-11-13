@@ -2,9 +2,20 @@
 
 Portfólio pessoal, https://guilhermerissondev.github.io
 
-Página estática (`index.html`) mais o retrato em `guilherme-risson.jpg`, sem
-build e sem dependências externas: as fontes são as do sistema. Servida pelo GitHub Pages a partir da branch `main`, raiz do
+Página estática (`index.html`), sem build e sem dependências externas: nada é
+carregado de CDN. Servida pelo GitHub Pages a partir da branch `main`, raiz do
 repositório.
+
+- `fonts/`: Inter, Instrument Serif e JetBrains Mono em woff2, só com os
+  caracteres de PT, EN e ES (licença SIL OFL 1.1, ver `fonts/LICENSE.md`).
+- `img/guilherme-risson-*.{avif,webp}`: retrato com fundo transparente em 560 e
+  1120 px. `guilherme-risson.jpg` é o fallback e a imagem do JSON-LD.
+- `og/portfolio.png`: imagem de compartilhamento (1200×630).
+- `favicon.svg` e `apple-touch-icon.png`: monograma GR.
+
+Tema claro e escuro: os tokens de cor ficam no `:root` do `index.html`; o botão
+do cabeçalho grava a escolha em `localStorage`. Todo texto visível tem chave
+`data-i18n` com versões em PT (no HTML), EN e ES (no objeto `I18N`).
 
 Para editar: mexa em `index.html` e faça push. O Pages republica em ~1 minuto.
 
