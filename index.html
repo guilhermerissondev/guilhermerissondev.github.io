@@ -518,7 +518,7 @@
  }
  a.screen:hover .screen-cta, a.screen:focus-visible .screen-cta { opacity: 1; transform: none; }
 
- /* Pipeline: cada etapa acende em sequência e, no fim, o painel ao lado mostra o resultado */
+ /* Pipeline do TikTok: cada etapa acende em sequência, o celular mostra a legenda com fonte */
  .pipeline {
  display: grid;
  grid-template-columns: minmax(0, 1fr) clamp(110px, 10.5vw, 150px);
@@ -574,15 +574,6 @@
  .phone-bar { position: absolute; left: 10px; right: 10px; bottom: 10px; height: 3px; background: var(--rule); }
  .phone-bar i { display: block; height: 100%; width: 0; background: var(--accent); }
  .phone.ready .phone-bar i { width: 100%; transition: width 3.2s linear; }
- /* Variante do painel: relatório das checagens no lugar do celular */
- .report { aspect-ratio: 3 / 4; border-radius: 0; }
- .report::before {
- content: "";
- position: absolute;
- inset: 12px 12px auto;
- height: 42%;
- background: repeating-linear-gradient(var(--rule) 0 1px, transparent 1px 9px);
- }
 
  .cases { margin-bottom: -88px; }
  .case:last-child { border-bottom: 0; }
@@ -714,7 +705,7 @@
  <p class="label reveal" data-i18n="proj.label">02 / Projetos</p>
  <div class="body">
  <h2 class="reveal" data-i18n="proj.h2">Feitos de<br>ponta a ponta.</h2>
- <p class="lede reveal" data-i18n="proj.lede">Quatro produtos próprios levados ao uso real e um sistema interno da Vitru. Dois deles você testa aqui mesmo, no navegador.</p>
+ <p class="lede reveal" data-i18n="proj.lede">Quatro produtos que levei da ideia ao uso real: coleta, banco, API, interface e deploy. Dois deles você testa aqui mesmo, no navegador.</p>
 
  <div class="cases">
 
@@ -818,38 +809,6 @@
     </ol>
     <div class="phone" aria-hidden="true">
      <div class="phone-caption"><span class="claim" data-i18n="c4.claim">Cada fato dito no vídeo</span><span class="source" data-i18n="c4.source">sai com a fonte que o comprova</span></div>
-     <div class="phone-bar"><i></i></div>
-    </div>
-   </div>
-  </div>
- </article>
-
- <article class="case reveal" id="base-de-alunos">
-  <div class="case-text">
-   <p class="label case-cat"><span>05</span> <span data-i18n="c5.cat">Código interno</span> <span class="badge" data-i18n="c5.status">Em uso na Vitru</span></p>
-   <h3 data-i18n="c5.h3">Base de Alunos 2027</h3>
-   <p class="case-desc" data-i18n="c5.desc">Projeta quantos alunos a UniCesumar terá em cada módulo de 2027 e quantos vão cursar cada disciplina, por polo e curso. Mais de dez fontes acadêmicas e comerciais passam por camadas bronze, silver e gold em DuckDB, e nada chega ao Power BI sem passar pelas checagens.</p>
-   <dl class="metrics">
-    <div><dt data-count="26" data-suffix=" mi+" data-suffix-en="M+" data-suffix-es=" M+">26 mi+</dt><dd data-i18n="c5.m1">linhas de origem</dd></div>
-    <div><dt data-count="50">50</dt><dd data-i18n="c5.m2">checagens antes de publicar</dd></div>
-    <div><dt data-count="0">0</dt><dd data-i18n="c5.m3">diferenças entre duas execuções completas</dd></div>
-   </dl>
-   <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>SQL</span><span>scikit-learn</span><span>Power BI</span></p>
-  </div>
-  <div class="screen screen-pipeline" aria-label="Animação do pipeline de dados" data-i18n-aria="c5.aria">
-   <span class="screen-bar"><i></i><i></i><i></i><span>run.py / base_alunos_2027</span></span>
-   <div class="pipeline">
-    <ol class="steps">
-     <li><b data-i18n="c5.b1">descoberta</b><span data-i18n="c5.s1">hash de cada arquivo</span></li>
-     <li><b>bronze</b><span data-i18n="c5.s2">esquema mínimo</span></li>
-     <li><b>silver</b><span data-i18n="c5.s3">fatos, taxas, jornada</span></li>
-     <li><b>gold</b><span data-i18n="c5.s4">25 tabelas Parquet</span></li>
-     <li><b data-i18n="c5.b5">checagens</b><span data-i18n="c5.s5">50 antes de publicar</span></li>
-     <li><b data-i18n="c5.b6">portão</b><span data-i18n="c5.s6">só entra se não piorar</span></li>
-     <li><b>power bi</b><span data-i18n="c5.s7">pronto para consumo</span></li>
-    </ol>
-    <div class="phone report" aria-hidden="true">
-     <div class="phone-caption"><span class="claim" data-i18n="c5.claim">50 checagens, 0 falhas críticas</span><span class="source" data-i18n="c5.source">publicado</span></div>
      <div class="phone-bar"><i></i></div>
     </div>
    </div>
@@ -1002,7 +961,7 @@
  "about.p2": "In my own projects, I take products from code to real use. Job Hunters is a live job-matching SaaS built with FastAPI, PostgreSQL and Next.js, with 380 tests, CI on GitHub Actions and 21 ADRs. Guia do Mercado is a Telegram bot that prices a shopping list with data from 20 supermarket chains across 508 regions of Brazil.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
- "proj.lede": "Four products of my own taken to real use, plus an internal system at Vitru. You can try two of them right here, in the browser.",
+ "proj.lede": "Four products I took from idea to real use: data collection, database, API, interface and deploy. You can try two of them right here, in the browser.",
  "btn.code": "Code",
  "screen.try": "Click to try it",
  "screen.open": "Real interface, synthetic data",
@@ -1050,26 +1009,6 @@
  "exp.label": "03 / Experience",
  "exp.h2": "Experience.",
  "exp1.when": "2026 - present",
- "c5.cat": "Internal code",
- "c5.status": "In use at Vitru",
- "c5.h3": "2027 Student Base",
- "c5.desc": "Forecasts how many students UniCesumar will have in each module of 2027 and how many will take each course, by campus and program. More than ten academic and commercial sources go through bronze, silver and gold layers in DuckDB, and nothing reaches Power BI without passing the checks.",
- "c5.m1": "source rows",
- "c5.m2": "checks before publishing",
- "c5.m3": "differences between two full runs",
- "c5.aria": "Animation of the data pipeline",
- "c5.b1": "discovery",
- "c5.b5": "checks",
- "c5.b6": "gate",
- "c5.s1": "hash of every file",
- "c5.s2": "minimum schema",
- "c5.s3": "facts, rates, journey",
- "c5.s4": "25 Parquet tables",
- "c5.s5": "50 before publishing",
- "c5.s6": "ships only if no worse",
- "c5.s7": "ready for reporting",
- "c5.claim": "50 checks, 0 critical failures",
- "c5.source": "published",
  "exp1.role": "Mid-level Data Analyst, Academic Planning. In practice, I build and maintain the systems below.",
  "exp1.h1": "Instructor allocation",
  "exp1.d1": "instructors assigned to more than 350 classes per module, in minutes. It used to take weeks in spreadsheets.",
@@ -1119,7 +1058,7 @@
  "about.p2": "En proyectos propios, llevo productos del código al uso real. Job Hunters es un SaaS de vacantes en línea, con FastAPI, PostgreSQL y Next.js, 380 pruebas, CI en GitHub Actions y 21 ADRs. Guia do Mercado es un bot de Telegram que estima la lista de compras con precios de 20 cadenas de supermercados en 508 regiones de Brasil.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
- "proj.lede": "Cuatro productos propios llevados al uso real y un sistema interno de Vitru. Dos de ellos los puedes probar aquí mismo, en el navegador.",
+ "proj.lede": "Cuatro productos que llevé de la idea al uso real: recolección, base de datos, API, interfaz y deploy. Dos de ellos los puedes probar aquí mismo, en el navegador.",
  "btn.code": "Código",
  "screen.try": "Haz clic para probar",
  "screen.open": "Interfaz real, datos sintéticos",
@@ -1167,26 +1106,6 @@
  "exp.label": "03 / Experiencia",
  "exp.h2": "Experiencia.",
  "exp1.when": "2026 - actual",
- "c5.cat": "Código interno",
- "c5.status": "En uso en Vitru",
- "c5.h3": "Base de Alumnos 2027",
- "c5.desc": "Proyecta cuántos alumnos tendrá UniCesumar en cada módulo de 2027 y cuántos cursarán cada asignatura, por sede y carrera. Más de diez fuentes académicas y comerciales pasan por capas bronze, silver y gold en DuckDB, y nada llega a Power BI sin pasar las verificaciones.",
- "c5.m1": "filas de origen",
- "c5.m2": "verificaciones antes de publicar",
- "c5.m3": "diferencias entre dos ejecuciones completas",
- "c5.aria": "Animación del pipeline de datos",
- "c5.b1": "detección",
- "c5.b5": "verificación",
- "c5.b6": "compuerta",
- "c5.s1": "hash de cada archivo",
- "c5.s2": "esquema mínimo",
- "c5.s3": "hechos, tasas, recorrido",
- "c5.s4": "25 tablas Parquet",
- "c5.s5": "50 antes de publicar",
- "c5.s6": "solo entra si no empeora",
- "c5.s7": "listo para el consumo",
- "c5.claim": "50 verificaciones, 0 fallas críticas",
- "c5.source": "publicado",
  "exp1.role": "Analista de Datos Pleno, Planificación Académica. En la práctica, desarrollo y mantengo los sistemas de abajo.",
  "exp1.h1": "Asignación docente",
  "exp1.d1": "docentes distribuidos en más de 350 clases por módulo, en minutos. Antes tomaba semanas en hojas de cálculo.",
@@ -1302,7 +1221,7 @@
  }
  select.addEventListener("change", () => document.querySelectorAll("[data-count]").forEach((el) => formatCount(el, Number(el.dataset.count))));
 
- // Pipelines: acende uma etapa por vez e, no fim, mostra o resultado no painel ao lado
+ // Pipeline do TikTok: acende uma etapa por vez e, no fim, mostra a legenda com fonte
  function runPipeline(box) {
  const steps = [...box.querySelectorAll(".steps li")];
  const phone = box.querySelector(".phone");
