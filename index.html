@@ -499,11 +499,11 @@
  <div class="body">
  <h2 class="reveal" data-i18n="about.h2">Backend<br>em Python.</h2>
  <div class="cols reveal">
- <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também mantenho pipelines em Python sobre bases com mais de 40 milhões de linhas.</p>
+ <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também construí o pipeline que projeta a base de alunos de 2027: junta mais de 26 milhões de linhas de dez fontes, reprocessa só o que mudou e só publica depois de passar por 50 checagens automáticas.</p>
  <p data-i18n="about.p2">Nos projetos próprios, levo produtos do código ao uso real. O Job Hunters é um SaaS de vagas no ar, com FastAPI, PostgreSQL e Next.js, 380 testes, CI no GitHub Actions e 21 ADRs. O Guia do Mercado é um bot de Telegram que estima a lista de compras com preços de 20 redes de supermercado em 508 regiões do país.</p>
  </div>
  <p class="stack label">
- <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span><span>pgvector</span><span>OR-Tools</span><span>LLM</span>
+ <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span><span>pgvector</span><span>DuckDB</span><span>Parquet</span><span>OR-Tools</span><span>LLM</span>
  </p>
  </div>
 </section>
@@ -635,7 +635,7 @@
  <div class="row">
  <span class="label" data-i18n="exp1.when">2026 - hoje</span>
  <h3>Vitru Educação</h3>
- <p data-i18n="exp1.desc">Desenvolvi e mantenho em produção o otimizador de alocação docente (FastAPI, React, TypeScript, OR-Tools), além de automações e pipelines de dados em Python. Cargo: Analista de Dados Pleno.</p>
+ <p data-i18n="exp1.desc">Desenvolvi e mantenho em produção o otimizador de alocação docente (FastAPI, React, TypeScript, OR-Tools) e construí o pipeline de projeção da base de alunos 2027 (Python, DuckDB, Parquet). Cargo: Analista de Dados Pleno.</p>
  <span></span>
  </div>
  <div class="row">
@@ -730,7 +730,7 @@
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
  "about.h2": "Backend<br>in Python.",
- "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also maintain Python pipelines over datasets with more than 40 million rows.",
+ "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also built the pipeline that forecasts the 2027 student base: it brings together more than 26 million rows from ten sources, reprocesses only what changed and publishes only after passing 50 automated checks.",
  "about.p2": "In my own projects, I take products from code to real use. Job Hunters is a live job-matching SaaS built with FastAPI, PostgreSQL and Next.js, with 380 tests, CI on GitHub Actions and 21 ADRs. Guia do Mercado is a Telegram bot that prices a shopping list with data from 20 supermarket chains across 508 regions of Brazil.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
@@ -777,7 +777,7 @@
  "exp.label": "03 / Experience",
  "exp.h2": "Experience.",
  "exp1.when": "2026 - present",
- "exp1.desc": "I built and maintain in production the instructor allocation optimizer (FastAPI, React, TypeScript, OR-Tools), plus Python automations and data pipelines. Title: Mid-level Data Analyst.",
+ "exp1.desc": "I built and maintain in production the instructor allocation optimizer (FastAPI, React, TypeScript, OR-Tools) and built the 2027 student base forecasting pipeline (Python, DuckDB, Parquet). Title: Mid-level Data Analyst.",
  "exp2.desc": "Assistant operator. Production and quality KPI monitoring and mapping of operational bottlenecks.",
  "edu.label": "04 / Education",
  "edu.h2": "Education.",
@@ -804,7 +804,7 @@
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
  "about.h2": "Backend<br>en Python.",
- "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También mantengo pipelines en Python sobre bases con más de 40 millones de filas.",
+ "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También construí el pipeline que proyecta la base de alumnos de 2027: reúne más de 26 millones de filas de diez fuentes, reprocesa solo lo que cambió y solo publica después de pasar 50 verificaciones automáticas.",
  "about.p2": "En proyectos propios, llevo productos del código al uso real. Job Hunters es un SaaS de vacantes en línea, con FastAPI, PostgreSQL y Next.js, 380 pruebas, CI en GitHub Actions y 21 ADRs. Guia do Mercado es un bot de Telegram que estima la lista de compras con precios de 20 cadenas de supermercados en 508 regiones de Brasil.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
@@ -851,7 +851,7 @@
  "exp.label": "03 / Experiencia",
  "exp.h2": "Experiencia.",
  "exp1.when": "2026 - actual",
- "exp1.desc": "Desarrollé y mantengo en producción el optimizador de asignación docente (FastAPI, React, TypeScript, OR-Tools), además de automatizaciones y pipelines de datos en Python. Cargo: Analista de Datos Pleno.",
+ "exp1.desc": "Desarrollé y mantengo en producción el optimizador de asignación docente (FastAPI, React, TypeScript, OR-Tools) y construí el pipeline de proyección de la base de alumnos 2027 (Python, DuckDB, Parquet). Cargo: Analista de Datos Pleno.",
  "exp2.desc": "Operador asistente. Monitoreo de KPIs de producción y calidad y mapeo de cuellos de botella operativos.",
  "edu.label": "04 / Formación",
  "edu.h2": "Formación.",
