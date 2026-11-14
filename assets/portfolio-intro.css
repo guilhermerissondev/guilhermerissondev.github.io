@@ -1,0 +1,104 @@
+/* The opening uses the portfolio's own colour and typography tokens. */
+#portfolio-intro { display: none; }
+.intro-pending { overflow: hidden; }
+.intro-pending .hero h1 .line > span,
+.intro-pending .hero .intro, .intro-pending .hero .label,
+.intro-pending .hero .actions, .intro-pending .hero .metrics,
+.intro-pending .portrait img { animation-play-state: paused; }
+.intro-pending #portfolio-intro {
+ display: flex; position: fixed; inset: 0; z-index: 100;
+ flex-direction: column; justify-content: space-between;
+ background: var(--bg); color: var(--ink); overflow: hidden;
+ isolation: isolate;
+}
+.opening-top, .opening-bottom {
+ position: relative; z-index: 3; padding: 26px var(--pad);
+ display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.opening-name { font: 500 16px var(--sans); letter-spacing: -.04em; white-space: nowrap; }
+.opening-skip {
+ border: 0; background: transparent; color: inherit;
+ padding: 12px 0 12px 18px; font: 400 13px var(--sans); white-space: nowrap; cursor: pointer;
+}
+.opening-skip:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.opening-scene { position: absolute; inset: 24% 0 21%; opacity: 0; }
+#portfolio-intro.is-ready .opening-scene, #portfolio-intro.is-ready .opening-hook { opacity: 1; }
+/* The hook sits in the band between the top bar and the carousel. */
+.opening-hook {
+ position: absolute; inset: 64px var(--pad) 76%; z-index: 2; margin: 0;
+ display: grid; place-items: center; text-align: center; text-wrap: balance; pointer-events: none;
+ font: 400 clamp(28px, min(3.4vw, 6vh), 52px)/1.05 var(--serif); letter-spacing: -.02em;
+ opacity: 0;
+}
+/* Each pass is a flat layer with its own perspective, so blurring it never shifts the screens. */
+.opening-track { position: absolute; inset: 0; perspective: 700px; }
+/* Convex screenshot surface: the centre projects forward, the edges recede. */
+.opening-card {
+ position: absolute; margin: 0; top: 50%; left: 50%;
+ width: min(54vw, 720px); max-height: 90%; aspect-ratio: 1.7; transform-style: preserve-3d;
+ backface-visibility: hidden; will-change: transform; color: #171717;
+}
+.opening-card img { display: block; width: 100%; height: calc(100% - 40px); visibility: hidden; }
+.opening-surface { position: absolute; inset: 0 0 40px; transform-style: preserve-3d; pointer-events: none; }
+.opening-strip { position: absolute; top: 0; left: 50%; backface-visibility: hidden; background-repeat: no-repeat; }
+.opening-card figcaption {
+ position: relative; transform: translateZ(1px);
+ height: 40px; display: flex; justify-content: space-between; align-items: center;
+ padding: 0 16px; gap: 8px; font: 500 12px var(--sans); background: #fff;
+ box-shadow: inset 0 0 0 1px #00000014;
+}
+.opening-card figcaption span { color: #686868; font-weight: 400; font-size: 10px; }
+.opening-bottom { align-items: flex-end; padding-bottom: 38px; }
+.opening-stack {
+ position: relative; width: 100%; overflow-x: auto; overflow-y: hidden;
+ scrollbar-width: none; overscroll-behavior-x: contain;
+}
+.opening-stack::-webkit-scrollbar { display: none; }
+.opening-technologies {
+ display: flex; align-items: center; justify-content: space-between; gap: clamp(22px, 2.8vw, 42px);
+ width: max-content; min-width: 100%; list-style: none; margin: 0; padding: 14px 0;
+ visibility: hidden;
+}
+#portfolio-intro.is-ready .opening-technologies { visibility: visible; }
+.opening-technologies li {
+ flex: none; white-space: nowrap; color: var(--ink);
+ font: 400 clamp(24px, 2.65vw, 36px)/1.25 var(--serif);
+ letter-spacing: -.015em;
+}
+/* Untyped characters keep their space, so the row never reflows while it is typed. */
+.opening-technologies .opening-untyped { visibility: hidden; }
+.opening-caret { display: inline-block; position: relative; width: 0; height: 0; }
+.opening-caret::after {
+ content: ""; position: absolute; left: .05em; bottom: -.14em; width: 2px; height: .92em;
+ background: var(--accent);
+}
+.intro-released .hero h1 .line > span,
+.intro-released .hero .intro, .intro-released .hero .label,
+.intro-released .hero .actions, .intro-released .hero .metrics,
+.intro-released .portrait img { animation-play-state: running; }
+@media (max-width: 700px) {
+ .opening-top { padding-top: 16px; gap: 12px; }
+ .opening-name { font-size: 14px; }
+ .opening-skip { padding-left: 6px; }
+ .opening-scene { inset: 26% 0 26%; }
+ .opening-hook { inset: 56px var(--pad) 74%; }
+ .opening-track { perspective: 425px; }
+ .opening-card { width: 82vw; aspect-ratio: 1.2; }
+ .opening-card figcaption { padding: 0 12px; font-size: 11px; }
+ .opening-card figcaption span { display: none; }
+ .opening-bottom { display: block; padding-bottom: max(28px, env(safe-area-inset-bottom)); }
+ .opening-technologies { gap: 25px; }
+ .opening-technologies li { font-size: 25px; }
+}
+@media (max-width: 360px) { .opening-hook { font-size: 24px; } }
+/* Short landscape screens: the hook moves into the top bar, between the name and the skip button. */
+@media (max-height: 500px) {
+ .opening-card { width: 40vw; }
+ .opening-hook { inset: 0 200px auto; height: 92px; font-size: 20px; }
+ .opening-bottom { padding-bottom: 18px; }
+ .opening-technologies li { font-size: 24px; }
+}
+@media (max-height: 500px) and (max-width: 700px) {
+ .opening-hook { inset: 0 170px auto; height: 72px; font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .intro-pending #portfolio-intro { display: none; } }

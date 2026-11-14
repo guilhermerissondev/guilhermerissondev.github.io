@@ -40,6 +40,20 @@
 
 <script>
  document.documentElement.classList.add("js");
+ // First visit only; direct section links and reduced motion go straight to the page.
+ try {
+ const forceIntro = new URLSearchParams(location.search).get("intro") === "1";
+ if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+     (forceIntro || (!sessionStorage.getItem("portfolio-intro-seen") && performance.getEntriesByType("navigation")[0]?.type !== "back_forward"))) {
+  document.documentElement.classList.add("intro-pending");
+  window.portfolioIntroFallback = setTimeout(() => {
+   document.documentElement.classList.remove("intro-pending");
+   document.querySelectorAll("body > header, body > main, body > footer").forEach(el => { el.inert = false; });
+   dispatchEvent(new Event("portfolio:intro-timeout"));
+   dispatchEvent(new Event("portfolio:intro-ready"));
+  }, 10000);
+ }
+ } catch {}
  try {
  const saved = localStorage.getItem("theme");
  if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
@@ -635,8 +649,26 @@
  .steps li span { display: none; }
  }
 </style>
+<link rel="stylesheet" href="assets/portfolio-intro.css">
 </head>
 <body>
+<div id="portfolio-intro" role="dialog" aria-modal="true" aria-label="Projetos selecionados · Guilherme Risson" data-i18n-aria="intro.aria">
+ <div class="opening-top"><span class="opening-name">Guilherme Risson</span><button class="opening-skip" type="button" data-i18n="intro.skip">Pular apresentação ↗</button></div>
+ <div class="opening-scene" aria-hidden="true"><div class="opening-track">
+  <figure class="opening-card"><img src="img/guia-do-mercado.webp" width="1200" height="750" alt="" decoding="async"><figcaption>Guia do Mercado<span data-i18n="intro.c1">Bot de Telegram</span></figcaption></figure>
+  <figure class="opening-card"><img src="img/job-hunters.webp" width="1200" height="2250" alt="" decoding="async"><figcaption>Job Hunters<span data-i18n="intro.c2">Plataforma de vagas</span></figcaption></figure>
+  <figure class="opening-card"><img src="img/teacher-allocation.webp" width="1200" height="2000" alt="" decoding="async"><figcaption>Teacher Allocation<span data-i18n="intro.c3">Otimização docente</span></figcaption></figure>
+ </div></div>
+ <p class="opening-hook" data-i18n="intro.hook">Seja bem-vindo(a), é um prazer apresentar meu trabalho!</p>
+ <div class="opening-bottom">
+  <div class="opening-stack" aria-label="Principais tecnologias" data-i18n-aria="intro.stack">
+   <ul class="opening-technologies">
+    <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Docker</li><li>pytest</li><li>GitHub Actions</li>
+   </ul>
+  </div>
+ </div>
+</div>
+
 
 <div class="progress" aria-hidden="true"></div>
 <header class="top" id="topo">
@@ -939,6 +971,13 @@
 <script>
  const I18N = {
  en: {
+ "intro.aria": "Selected projects · Guilherme Risson",
+ "intro.skip": "Skip intro ↗",
+ "intro.hook": "Welcome, it’s a pleasure to present my work!",
+ "intro.stack": "Main technologies",
+ "intro.c1": "Telegram bot",
+ "intro.c2": "Job platform",
+ "intro.c3": "Instructor allocation",
  "top.role": "Backend Developer",
  "top.cvAria": "Download résumé (PDF)",
  "top.theme": "Toggle light and dark theme",
@@ -1036,6 +1075,13 @@
  "footer.top": "Back to top ↑",
  },
  es: {
+ "intro.aria": "Proyectos seleccionados · Guilherme Risson",
+ "intro.skip": "Saltar presentación ↗",
+ "intro.hook": "¡Bienvenido(a), es un placer presentar mi trabajo!",
+ "intro.stack": "Tecnologías principales",
+ "intro.c1": "Bot de Telegram",
+ "intro.c2": "Plataforma de vacantes",
+ "intro.c3": "Optimización docente",
  "top.role": "Desarrollador Backend",
  "top.cvAria": "Descargar CV en PDF (inglés)",
  "top.theme": "Cambiar entre tema claro y oscuro",
@@ -1247,7 +1293,10 @@
  seen.unobserve(e.target);
  }
  }, { threshold: 0.18 });
- document.querySelectorAll(".reveal").forEach((el) => seen.observe(el));
+ const observeReveals = () => document.querySelectorAll(".reveal").forEach((el) => seen.observe(el));
+ if (document.documentElement.classList.contains("intro-pending")) {
+  addEventListener("portfolio:intro-ready", observeReveals, { once: true });
+ } else observeReveals();
 
  // Link do cabeçalho da seção que está no meio da tela
  const navLinks = new Map([...document.querySelectorAll(".nav a")].map((a) => [a.getAttribute("href").slice(1), a]));
@@ -1264,5 +1313,6 @@
  sizeScreens();
 </script>
 
+<script src="assets/portfolio-intro.js"></script>
 </body>
 </html>
