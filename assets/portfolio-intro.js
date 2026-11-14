@@ -139,6 +139,9 @@
   const blur = Math.max(0, Math.min((speed - PASS_SPEED) * 3.5, 10));
   track.style.filter = blur ? `blur(${blur}px)` : 'none';
   echo.style.filter = `blur(${Math.max(blur, ECHO_BLUR)}px)`;
+  // The layer holding the screen nearest the centre goes on top, so the last sharp
+  // screen leaves behind the first blurred one instead of sliding over it.
+  echo.style.zIndex = position > originals.length - .5 ? '1' : '';
  }
 
  function measure() { cardWidth = originals[0].offsetWidth; gap = cardWidth * 1.06; if (curved) buildSurfaces(); paint(distance); }
