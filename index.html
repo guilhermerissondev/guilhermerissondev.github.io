@@ -40,11 +40,13 @@
 
 <script>
  document.documentElement.classList.add("js");
- // First visit only; direct section links and reduced motion go straight to the page.
+ // First visit of the session and every reload; coming back from another page,
+ // direct section links and reduced motion go straight to the page.
  try {
  const forceIntro = new URLSearchParams(location.search).get("intro") === "1";
+ const arrival = performance.getEntriesByType("navigation")[0]?.type;
  if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches &&
-     (forceIntro || (!sessionStorage.getItem("portfolio-intro-seen") && performance.getEntriesByType("navigation")[0]?.type !== "back_forward"))) {
+     (forceIntro || arrival === "reload" || (!sessionStorage.getItem("portfolio-intro-seen") && arrival !== "back_forward"))) {
   document.documentElement.classList.add("intro-pending");
   window.portfolioIntroFallback = setTimeout(() => {
    document.documentElement.classList.remove("intro-pending");
@@ -649,7 +651,7 @@
  .steps li span { display: none; }
  }
 </style>
-<link rel="stylesheet" href="assets/portfolio-intro.css">
+<link rel="stylesheet" href="assets/portfolio-intro.css?v=2">
 </head>
 <body>
 <div id="portfolio-intro" role="dialog" aria-modal="true" aria-label="Projetos selecionados · Guilherme Risson" data-i18n-aria="intro.aria">
@@ -1313,6 +1315,6 @@
  sizeScreens();
 </script>
 
-<script src="assets/portfolio-intro.js"></script>
+<script src="assets/portfolio-intro.js?v=2"></script>
 </body>
 </html>

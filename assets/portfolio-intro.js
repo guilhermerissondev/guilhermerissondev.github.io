@@ -28,7 +28,7 @@
  const previousFocus = document.activeElement;
  const inertBefore = background.map(el => el.inert);
  background.forEach(el => { el.inert = true; });
- let frame = 0, started = 0, elapsed = 0, previous = 0, done = false;
+ let frame = 0, started = 0, elapsed = 0, previous = 0, done = false, played = true;
  let distance = 0, cardWidth = 0, gap = 0, curved = false;
  const animations = [];
  // The stack is typed out as if at a keyboard: one keystroke per character, slightly uneven.
@@ -93,7 +93,10 @@
   });
   curved = true;
  }
+ // The opening ends on the hero, even when a reload restored a scrolled position under it.
+ function toTop() { try { scrollTo({ top: 0, behavior: 'instant' }); } catch { scrollTo(0, 0); } }
  function release() {
+  toTop();
   root.classList.add('intro-released');
   background.forEach((el, i) => { el.inert = inertBefore[i]; });
   dispatchEvent(new Event('portfolio:intro-ready'));
@@ -103,10 +106,11 @@
   done = true; cancelAnimationFrame(frame); clearTimeout(window.portfolioIntroFallback);
   animations.forEach(a => a.cancel());
   const focused = document.activeElement === skip;
+  if (played) toTop();
   root.classList.remove('intro-pending'); root.classList.remove('intro-released');
   background.forEach((el, i) => { el.inert = inertBefore[i]; });
   overlay.remove();
-  try { sessionStorage.setItem('portfolio-intro-seen', '1'); } catch {}
+  try { if (played) sessionStorage.setItem('portfolio-intro-seen', '1'); } catch {}
   removeEventListener('resize', measure);
   document.removeEventListener('visibilitychange', visibility);
   document.removeEventListener('keydown', escape);
@@ -178,12 +182,13 @@
  addEventListener('resize', measure);
  addEventListener('portfolio:intro-timeout', finish);
  measure();
- // Start only with decoded screenshots. A slow connection gets the portfolio directly.
+ // Start only with decoded screenshots. A slow connection gets the portfolio directly,
+ // and the opening stays due for the next visit of the session.
  const imagesReady = Promise.all(originals.map(card => card.querySelector('img').decode()));
  Promise.race([imagesReady.then(() => true, () => false), new Promise(resolve => setTimeout(() => resolve(false), 1600))])
   .then(ready => {
    if (done) return;
-   if (!ready || quiet.matches) { finish(); return; }
+   if (!ready || quiet.matches) { played = ready; finish(); return; }
    buildSurfaces();
    // The hook, the scene and the stack stay hidden until the curved screens exist,
    // then arrive together over half a beat.

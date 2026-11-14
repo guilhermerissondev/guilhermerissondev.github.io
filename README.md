@@ -13,8 +13,9 @@ repositório.
 - `og/portfolio.png`: imagem de compartilhamento (1200×630).
 - `favicon.svg` e `apple-touch-icon.png`: monograma GR.
 - `assets/portfolio-intro.{css,js}`: abertura com o carrossel 3D dos projetos.
-  Roda uma vez por sessão; links de seção e `prefers-reduced-motion` vão direto
-  para a página. `?intro=1` força a abertura para conferir.
+  Roda na primeira visita da sessão e a cada recarregamento (F5); links de seção,
+  voltar/avançar e `prefers-reduced-motion` vão direto para a página. `?intro=1`
+  força a abertura para conferir.
 
 Tema claro e escuro: os tokens de cor ficam no `:root` do `index.html`; o botão
 do cabeçalho grava a escolha em `localStorage`. Todo texto visível tem chave
