@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guilherme Risson · Desenvolvedor Backend</title>
-<meta name="description" content="Desenvolvedor backend em Python, FastAPI e PostgreSQL. Desenvolvi e mantenho em produção o sistema de alocação docente da Vitru Educação. Busco vaga júnior de desenvolvedor backend.">
+<meta name="description" content="Desenvolvedor backend em Python, FastAPI e PostgreSQL. Desenvolvi e mantenho em produção o sistema de alocação docente da Vitru Educação. Busco uma vaga de backend Python júnior, 100% remota no Brasil.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://guilhermerissondev.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -695,20 +695,18 @@
 
 <div class="hero">
  <div class="hero-text">
- <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Disponível · backend júnior · remoto ou Maringá (PR)</span></p>
+ <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Backend Python júnior · 100% remoto no Brasil</span></p>
  <h1><span class="line"><span>Guilherme</span></span><span class="line"><span>Risson</span></span></h1>
  <div class="hero-foot">
- <p class="intro" data-i18n="hero.intro">Sou desenvolvedor backend em Python e atualmente trabalho como Analista de Dados Pleno na Vitru Educação, onde desenvolvi e mantenho em produção o sistema que distribui cerca de 200 docentes em mais de 350 turmas por módulo. Estudo Engenharia de Software na Uninter e busco uma vaga de desenvolvedor backend júnior, remota ou em Maringá (PR).</p>
+ <p class="intro" data-i18n="hero.intro">Na Vitru Educação, criei e mantenho o sistema que aloca cerca de 200 docentes em mais de 350 turmas por módulo. Com Python, FastAPI e OR-Tools, a alocação passou de semanas em planilhas a minutos.</p>
  <div class="actions">
- <a class="btn btn-primary" href="cv-guilherme-risson.pdf" target="_blank" rel="noopener" data-i18n-href="contact.cvFile"><span data-i18n="hero.cv">Baixar CV (PDF)</span> <span class="down" aria-hidden="true">↓</span></a>
- <a class="btn" href="#projetos"><span data-i18n="hero.projects">Ver projetos</span> <span class="down" aria-hidden="true">↓</span></a>
- <a class="btn" href="https://github.com/guilhermerissondev">GitHub</a>
- <a class="btn" href="https://www.linkedin.com/in/guilhermerisson/">LinkedIn</a>
+ <a class="btn btn-primary" href="#teacher-allocation" data-i18n="hero.optimizer">Ver o otimizador</a>
+ <a class="btn" href="#job-hunters" data-i18n="hero.jobs">Explorar o Job Hunters</a>
  </div>
  <dl class="metrics reveal">
  <div><dt data-count="200" data-prefix="~">~200</dt><dd data-i18n="hero.m1">docentes alocados por módulo na Vitru</dd></div>
- <div><dt data-count="4">4</dt><dd data-i18n="hero.m2">produtos próprios levados ao uso real</dd></div>
- <div><dt data-count="1071">1.071</dt><dd data-i18n="hero.m3">testes automatizados em dois projetos</dd></div>
+ <div><dt data-count="350" data-prefix="&gt;">&gt;350</dt><dd data-i18n="hero.m2">turmas por módulo na Vitru</dd></div>
+ <div><dt data-count="50">50</dt><dd data-i18n="hero.m3">verificações na projeção da base de alunos</dd></div>
  </dl>
  </div>
  </div>
@@ -726,7 +724,7 @@
  <div class="body">
  <h2 class="reveal" data-i18n="about.h2">Backend<br>em Python.</h2>
  <div class="cols reveal">
- <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também construí o pipeline que projeta a base de alunos de 2027: junta mais de 26 milhões de linhas de dez fontes, reprocessa só o que mudou e só publica depois de passar por 50 checagens automáticas.</p>
+ <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também construí o pipeline que projeta a base de alunos de 2027: junta mais de 26 milhões de linhas de fontes acadêmicas e comerciais, reprocessa só o que mudou e só publica depois de passar por 50 checagens automáticas.</p>
  <p data-i18n="about.p2">Nos projetos próprios, levo produtos do código ao uso real. O Job Hunters é um SaaS de vagas no ar, com FastAPI, PostgreSQL e Next.js, 380 testes, CI no GitHub Actions e 21 ADRs. O Guia do Mercado é um bot de Telegram que estima a lista de compras com preços de 20 redes de supermercado em 508 regiões do país.</p>
  </div>
  <p class="stack label">
@@ -743,35 +741,11 @@
 
  <div class="cases">
 
- <article class="case reveal" id="guia-do-mercado">
-  <div class="case-text">
-   <p class="label case-cat"><span>01</span> <span data-i18n="c1.cat">Bot de Telegram</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
-   <h3>Guia do Mercado</h3>
-   <p class="case-desc" data-i18n="c1.desc">Você manda a lista de compras numa mensagem e o bot devolve o preço econômico, típico e premium de cada item nos mercados da sua região. A lista é compartilhada: quem está no mercado marca o que pegou e o total se atualiza.</p>
-   <dl class="metrics">
-    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
-    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
-    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
-   </dl>
-   <p class="stack label"><span>Python</span><span>TypeScript</span><span>grammY</span><span>PostgreSQL</span><span>pg_cron</span><span>Supabase</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
-    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
-    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
-   </div>
-  </div>
-  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
-   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
-   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
-   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
-  </a>
- </article>
-
  <article class="case reveal" id="teacher-allocation">
   <div class="case-text">
-   <p class="label case-cat"><span>02</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
+   <p class="label case-cat"><span>01</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
    <h3>Teacher Allocation Optimizer</h3>
-   <p class="case-desc" data-i18n="c2.desc">Distribui cerca de 200 docentes em mais de 350 turmas por módulo com CP-SAT, respeitando perfil, carga horária e agenda. Cada rodada é validada, auditada e comparável com cenários. Antes, o trabalho levava semanas em planilha.</p>
+   <p class="case-desc" data-i18n="c2.desc">Desenvolvi a API em FastAPI que recebe a planilha, valida os dados e aciona o OR-Tools. Por exemplo, um docente disponível apenas de manhã não pode cobrir uma turma à noite. O resultado mostra as alocações e as ofertas descobertas para a equipe revisar.</p>
    <dl class="metrics">
     <div><dt data-count="93.8" data-decimals="1" data-suffix="%">93,8%</dt><dd data-i18n="c2.m1">das ofertas cobertas na base de demonstração</dd></div>
     <div><dt data-count="2.2" data-decimals="1" data-suffix=" s">2,2 s</dt><dd data-i18n="c2.m2">para a solução ótima</dd></div>
@@ -793,11 +767,11 @@
 
  <article class="case reveal" id="job-hunters">
   <div class="case-text">
-   <p class="label case-cat"><span>03</span> <span data-i18n="c3.cat">SaaS</span> <span class="badge" data-i18n="c3.status">No ar</span></p>
+   <p class="label case-cat"><span>02</span> <span data-i18n="c3.cat">SaaS</span> <span class="badge" data-i18n="c3.status">No ar</span></p>
    <h3>Job Hunters</h3>
-   <p class="case-desc" data-i18n="c3.desc">Coleta vagas todo dia direto das páginas de carreira e indica as que casam com o seu currículo. Cada indicação vem com o trecho do anúncio e a linha do CV que a justificam, e chega no Telegram.</p>
+   <p class="case-desc" data-i18n="c3.desc">Criei o Job Hunters para mostrar por que uma vaga combina com um currículo. A aplicação coleta anúncios e relaciona os requisitos a trechos da experiência. Em um exemplo fictício, uma vaga pede FastAPI e a recomendação destaca “desenvolvi uma API de matrículas com FastAPI”.</p>
    <dl class="metrics">
-    <div><dt data-count="98" data-prefix="~" data-suffix=" mil" data-suffix-en="k">~98 mil</dt><dd data-i18n="c3.m1">vagas de 649 fontes</dd></div>
+    <div><dt data-count="98" data-prefix="~" data-suffix=" mil" data-suffix-en="k">~98 mil</dt><dd data-i18n="c3.m1">vagas de 649 fontes no registro de nov/2026</dd></div>
     <div><dt data-count="380">380</dt><dd data-i18n="c3.m2">testes automatizados</dd></div>
     <div><dt data-count="21">21</dt><dd data-i18n="c3.m3">ADRs de arquitetura</dd></div>
    </dl>
@@ -810,6 +784,30 @@
    <span class="screen-bar"><i></i><i></i><i></i><span>job-hunters-ebon.vercel.app</span></span>
    <span class="screen-view"><img src="img/job-hunters.webp" width="1200" height="2250" loading="lazy" alt="Página do Job Hunters: vagas encontradas, agentes de coleta, carreira e currículo"></span>
    <span class="screen-cta label" data-i18n="screen.live">Produto no ar</span>
+  </a>
+ </article>
+
+ <article class="case reveal" id="guia-do-mercado">
+  <div class="case-text">
+   <p class="label case-cat"><span>03</span> <span data-i18n="c1.cat">Bot de Telegram</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
+   <h3>Guia do Mercado</h3>
+   <p class="case-desc" data-i18n="c1.desc">Você manda a lista de compras numa mensagem e o bot devolve o preço econômico, típico e premium de cada item nos mercados da sua região. A lista é compartilhada: quem está no mercado marca o que pegou e o total se atualiza.</p>
+   <dl class="metrics">
+    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
+    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
+    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
+   </dl>
+   <p class="stack label"><span>Python</span><span>TypeScript</span><span>grammY</span><span>PostgreSQL</span><span>pg_cron</span><span>Supabase</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
+    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
+    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
+   </div>
+  </div>
+  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
+   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
+   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
+   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
   </a>
  </article>
 
@@ -876,7 +874,7 @@
  <div>
  <p class="label" data-i18n="exp1.h2">Base de alunos 2027</p>
  <p class="hl-num" data-count="50">50</p>
- <p class="hl-text" data-i18n="exp1.d2">checagens automáticas antes de publicar a projeção, sobre mais de 26 milhões de linhas de dez fontes.</p>
+ <p class="hl-text" data-i18n="exp1.d2">checagens automáticas antes de publicar a projeção, sobre mais de 26 milhões de linhas de fontes acadêmicas e comerciais.</p>
  <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span></p>
  </div>
  <div>
@@ -938,7 +936,7 @@
  <a class="row row-email" href="mailto:guilhermerisson@icloud.com">
  <span class="label" data-i18n="contact.email">E-mail</span>
  <h3>guilhermerisson<wbr>@icloud.com</h3>
- <p data-i18n="contact.emailDesc">Busco uma vaga de desenvolvedor backend júnior, remota ou em Maringá (PR).</p>
+ <p data-i18n="contact.emailDesc">Busco uma vaga de desenvolvimento backend Python júnior, 100% remota no Brasil.</p>
  <span class="arrow" aria-hidden="true">→</span>
  </a>
  <a class="row" href="https://www.linkedin.com/in/guilhermerisson/">
@@ -988,17 +986,18 @@
  "nav.proj": "Projects",
  "nav.exp": "Experience",
  "nav.contact": "Contact",
- "hero.status": "Available · junior backend · remote or Maringá, Brazil",
+ "hero.status": "Junior Python backend · fully remote in Brazil",
  "hero.cv": "Download résumé (PDF)",
- "hero.projects": "See projects",
+ "hero.optimizer": "Explore the optimizer",
+ "hero.jobs": "Explore Job Hunters",
  "hero.m1": "instructors assigned per module at Vitru",
- "hero.m2": "own products taken to real use",
- "hero.m3": "automated tests across two projects",
- "hero.intro": "I'm a Python backend developer, currently working as a Mid-level Data Analyst at Vitru Educação, where I built and maintain in production the system that assigns about 200 instructors to more than 350 classes per module. I study Software Engineering at Uninter and I'm looking for a junior backend developer role, remote or in Maringá, Brazil.",
+ "hero.m2": "classes per module at Vitru",
+ "hero.m3": "checks on the student forecast",
+ "hero.intro": "At Vitru Educação, I built and maintain the system that assigns about 200 instructors to over 350 classes per module. With Python, FastAPI and OR-Tools, allocation went from weeks in spreadsheets to minutes.",
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
  "about.h2": "Backend<br>in Python.",
- "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also built the pipeline that forecasts the 2027 student base: it brings together more than 26 million rows from ten sources, reprocesses only what changed and publishes only after passing 50 automated checks.",
+ "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also built the pipeline that forecasts the 2027 student base: it brings together more than 26 million rows from academic and commercial sources, reprocesses only what changed and publishes only after passing 50 automated checks.",
  "about.p2": "In my own projects, I take products from code to real use. Job Hunters is a live job-matching SaaS built with FastAPI, PostgreSQL and Next.js, with 380 tests, CI on GitHub Actions and 21 ADRs. Guia do Mercado is a Telegram bot that prices a shopping list with data from 20 supermarket chains across 508 regions of Brazil.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
@@ -1017,7 +1016,7 @@
  "c1.site": "Site",
  "c2.cat": "Open source",
  "c2.status": "In production at Vitru",
- "c2.desc": "Assigns about 200 instructors to more than 350 classes per module with CP-SAT, honoring profile, workload and schedule. Every run is validated, audited and comparable with scenarios. It used to take weeks in spreadsheets.",
+ "c2.desc": "I built the FastAPI service that validates the spreadsheet and runs OR-Tools. For example, an instructor available only in the morning cannot cover an evening class. The team can review assignments and uncovered classes.",
  "c2.m1": "of offers covered on the demo dataset",
  "c2.m2": "to the optimal solution",
  "c2.m3": "offers and 222 instructors",
@@ -1025,8 +1024,8 @@
  "c2.docs": "Docs",
  "c3.cat": "SaaS",
  "c3.status": "Live",
- "c3.desc": "Collects jobs every day straight from career pages and recommends the ones that match your résumé. Each recommendation comes with the job post excerpt and the résumé line that justify it, delivered on Telegram.",
- "c3.m1": "jobs from 649 sources",
+ "c3.desc": "I built Job Hunters to show why a job matches a résumé. It collects listings and links requirements to evidence from the candidate’s experience. In a fictional example, a role asks for FastAPI and the match highlights “built an enrollment API with FastAPI.”",
+ "c3.m1": "jobs from 649 sources in the Nov 2026 snapshot",
  "c3.m2": "automated tests",
  "c3.m3": "architecture ADRs",
  "c3.live": "Open the product",
@@ -1054,7 +1053,7 @@
  "exp1.h1": "Instructor allocation",
  "exp1.d1": "instructors assigned to more than 350 classes per module, in minutes. It used to take weeks in spreadsheets.",
  "exp1.h2": "2027 student base",
- "exp1.d2": "automated checks before the forecast is published, over more than 26 million rows from ten sources.",
+ "exp1.d2": "automated checks before the forecast is published, over more than 26 million rows from academic and commercial sources.",
  "exp1.h3": "Curriculum pipeline",
  "exp1.d3": "input layouts read every week, with 4 validation layers and an auditable history.",
  "exp2.desc": "Assistant operator. Production and quality KPI monitoring and mapping of operational bottlenecks.",
@@ -1071,7 +1070,7 @@
  "contact.label": "05 / Contact",
  "contact.h2": "Contact.",
  "contact.email": "Email",
- "contact.emailDesc": "Looking for a junior backend developer role, remote or in Maringá, Brazil.",
+ "contact.emailDesc": "I am looking for a junior Python backend role, fully remote in Brazil.",
  "contact.cv": "Résumé (PDF)",
  "contact.cvFile": "cv-guilherme-risson-en.pdf",
  "footer.top": "Back to top ↑",
@@ -1092,17 +1091,18 @@
  "nav.proj": "Proyectos",
  "nav.exp": "Experiencia",
  "nav.contact": "Contacto",
- "hero.status": "Disponible · backend junior · remoto o Maringá, Brasil",
+ "hero.status": "Backend Python junior · 100% remoto en Brasil",
  "hero.cv": "Descargar CV (PDF, inglés)",
- "hero.projects": "Ver proyectos",
+ "hero.optimizer": "Ver el optimizador",
+ "hero.jobs": "Explorar Job Hunters",
  "hero.m1": "docentes asignados por módulo en Vitru",
- "hero.m2": "productos propios llevados al uso real",
- "hero.m3": "pruebas automatizadas en dos proyectos",
- "hero.intro": "Soy desarrollador backend en Python y actualmente trabajo como Analista de Datos Pleno en Vitru Educação, donde desarrollé y mantengo en producción el sistema que asigna cerca de 200 docentes a más de 350 clases por módulo. Estudio Ingeniería de Software en Uninter y busco un puesto de desarrollador backend junior, remoto o en Maringá, Brasil.",
+ "hero.m2": "clases por módulo en Vitru",
+ "hero.m3": "verificaciones de la proyección de alumnos",
+ "hero.intro": "En Vitru Educação desarrollé y mantengo el sistema que asigna unos 200 docentes a más de 350 clases por módulo. Con Python, FastAPI y OR-Tools, la asignación pasó de semanas en hojas de cálculo a minutos.",
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
  "about.h2": "Backend<br>en Python.",
- "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También construí el pipeline que proyecta la base de alumnos de 2027: reúne más de 26 millones de filas de diez fuentes, reprocesa solo lo que cambió y solo publica después de pasar 50 verificaciones automáticas.",
+ "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También construí el pipeline que proyecta la base de alumnos de 2027: reúne más de 26 millones de filas de fuentes académicas y comerciales, reprocesa solo lo que cambió y solo publica después de pasar 50 verificaciones automáticas.",
  "about.p2": "En proyectos propios, llevo productos del código al uso real. Job Hunters es un SaaS de vacantes en línea, con FastAPI, PostgreSQL y Next.js, 380 pruebas, CI en GitHub Actions y 21 ADRs. Guia do Mercado es un bot de Telegram que estima la lista de compras con precios de 20 cadenas de supermercados en 508 regiones de Brasil.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
@@ -1121,7 +1121,7 @@
  "c1.site": "Sitio",
  "c2.cat": "Código abierto",
  "c2.status": "En producción en Vitru",
- "c2.desc": "Asigna cerca de 200 docentes a más de 350 clases por módulo con CP-SAT, respetando perfil, carga horaria y agenda. Cada ejecución se valida, se audita y se compara con escenarios. Antes tomaba semanas en hojas de cálculo.",
+ "c2.desc": "Desarrollé la API con FastAPI que valida la hoja de cálculo y ejecuta OR-Tools. Por ejemplo, un docente disponible solo por la mañana no puede cubrir una clase nocturna. El equipo revisa las asignaciones y las clases pendientes.",
  "c2.m1": "de las ofertas cubiertas en la base de demostración",
  "c2.m2": "hasta la solución óptima",
  "c2.m3": "ofertas y 222 docentes",
@@ -1129,8 +1129,8 @@
  "c2.docs": "Docs",
  "c3.cat": "SaaS",
  "c3.status": "En línea",
- "c3.desc": "Recolecta vacantes todos los días directo de las páginas de empleo y recomienda las que coinciden con tu currículum. Cada recomendación trae el fragmento del anuncio y la línea del CV que la justifican, y llega por Telegram.",
- "c3.m1": "vacantes de 649 fuentes",
+ "c3.desc": "Creé Job Hunters para explicar por qué una vacante encaja con un currículum. La aplicación recoge anuncios y vincula requisitos con experiencia. En un ejemplo ficticio, un puesto pide FastAPI y se destaca «desarrollé una API de matrículas con FastAPI».",
+ "c3.m1": "vacantes de 649 fuentes en el registro de nov/2026",
  "c3.m2": "pruebas automatizadas",
  "c3.m3": "ADRs de arquitectura",
  "c3.live": "Abrir el producto",
@@ -1158,7 +1158,7 @@
  "exp1.h1": "Asignación docente",
  "exp1.d1": "docentes distribuidos en más de 350 clases por módulo, en minutos. Antes tomaba semanas en hojas de cálculo.",
  "exp1.h2": "Base de alumnos 2027",
- "exp1.d2": "verificaciones automáticas antes de publicar la proyección, sobre más de 26 millones de filas de diez fuentes.",
+ "exp1.d2": "verificaciones automáticas antes de publicar la proyección, sobre más de 26 millones de filas de fuentes académicas y comerciales.",
  "exp1.h3": "Mallas curriculares",
  "exp1.d3": "formatos de entrada leídos cada semana, con 4 capas de validación e historial auditable.",
  "exp2.desc": "Operador asistente. Monitoreo de KPIs de producción y calidad y mapeo de cuellos de botella operativos.",
@@ -1175,7 +1175,7 @@
  "contact.label": "05 / Contacto",
  "contact.h2": "Contacto.",
  "contact.email": "Correo",
- "contact.emailDesc": "Busco un puesto de desarrollador backend junior, remoto o en Maringá, Brasil.",
+ "contact.emailDesc": "Busco un puesto de backend Python junior, 100% remoto en Brasil.",
  "contact.cv": "Currículum en PDF (inglés)",
  "contact.cvFile": "cv-guilherme-risson-en.pdf",
  "footer.top": "Volver arriba ↑",
