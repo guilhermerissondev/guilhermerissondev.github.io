@@ -534,7 +534,7 @@
  }
  a.screen:hover .screen-cta, a.screen:focus-visible .screen-cta { opacity: 1; transform: none; }
 
- /* Pipeline do TikTok: cada etapa acende em sequência, o celular mostra a legenda com fonte */
+ /* Pipeline animado: cada etapa acende em sequência, o cartão mostra o resultado verificado */
  .pipeline {
  display: grid;
  grid-template-columns: minmax(0, 1fr) clamp(110px, 10.5vw, 150px);
@@ -590,6 +590,7 @@
  .phone-bar { position: absolute; left: 10px; right: 10px; bottom: 10px; height: 3px; background: var(--rule); }
  .phone-bar i { display: block; height: 100%; width: 0; background: var(--accent); }
  .phone.ready .phone-bar i { width: 100%; transition: width 3.2s linear; }
+ .phone.card-out { aspect-ratio: 4 / 5; border-radius: 8px; }
 
  .cases { margin-bottom: -88px; }
  .case:last-child { border-bottom: 0; }
@@ -737,7 +738,7 @@
  <p class="label reveal" data-i18n="proj.label">02 / Projetos</p>
  <div class="body">
  <h2 class="reveal" data-i18n="proj.h2">Feitos de<br>ponta a ponta.</h2>
- <p class="lede reveal" data-i18n="proj.lede">Quatro produtos que levei da ideia ao uso real: coleta, banco, API, interface e deploy. Dois deles você testa aqui mesmo, no navegador.</p>
+ <p class="lede reveal" data-i18n="proj.lede">Cinco sistemas que levei da ideia ao uso real: APIs, validação de dados, otimização, bots e deploy. Dois deles você testa aqui mesmo, no navegador.</p>
 
  <div class="cases">
 
@@ -811,36 +812,66 @@
   </a>
  </article>
 
- <article class="case reveal" id="tiktok-viral">
+ <article class="case reveal" id="silent-data-defects">
   <div class="case-text">
-   <p class="label case-cat"><span>04</span> <span data-i18n="c4.cat">Agentes</span> <span class="badge" data-i18n="c4.status">Piloto automático</span></p>
-   <h3>TikTok Viral Generator</h3>
-   <p class="case-desc" data-i18n="c4.desc">Agentes que encontram o assunto em alta em tecnologia e ciência, pesquisam, ancoram cada afirmação numa fonte, roteirizam e produzem o vídeo em pt-BR. Um juiz de outra família de modelo reprova o roteiro sem fonte.</p>
+   <p class="label case-cat"><span>04</span> <span data-i18n="c4.cat">Qualidade de dados</span> <span class="badge" data-i18n="c4.status">Código aberto</span></p>
+   <h3>Silent Data Defects</h3>
+   <p class="case-desc" data-i18n="c4.desc">Validador de qualidade de dados em DuckDB e Parquet que ranqueia defeitos pelo impacto real na decisão e emite contratos YAML auto-verificados para bloquear regressões silenciosas em CI.</p>
    <dl class="metrics">
-    <div><dt data-count="4">4</dt><dd data-i18n="c4.m1">vídeos por dia, sem comando manual</dd></div>
-    <div><dt data-count="691">691</dt><dd data-i18n="c4.m2">testes automatizados</dd></div>
-    <div><dt data-count="0" data-prefix="US$ ">US$ 0</dt><dd data-i18n="c4.m3">de custo de produção</dd></div>
+    <div><dt data-count="25" data-suffix="x">25x</dt><dd data-i18n="c4.m1">mais rápido que ydata-profiling em 5M linhas</dd></div>
+    <div><dt data-count="24" data-suffix="x">24x</dt><dd data-i18n="c4.m2">menos memória no benchmark 5M×26</dd></div>
+    <div><dt data-count="100" data-suffix="%">100%</dt><dd data-i18n="c4.m3">precisão e recall em 14 defeitos injetados</dd></div>
    </dl>
-   <p class="stack label"><span>Python</span><span>Pydantic</span><span>SQLite</span><span>Gemini</span><span>Groq</span><span>ffmpeg</span></p>
+   <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>YAML</span><span>pytest</span></p>
    <div class="actions">
-    <a class="btn btn-primary" href="https://github.com/guilhermerissondev/tiktok-viral-generator"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
-    <a class="btn" href="https://github.com/guilhermerissondev/tiktok-viral-generator#arquitetura" data-i18n="c4.arch">Arquitetura</a>
+    <a class="btn btn-primary" href="https://github.com/guilhermerissondev/silent-data-defects"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
    </div>
   </div>
-  <div class="screen screen-pipeline" aria-label="Animação do pipeline de agentes" data-i18n-aria="c4.aria">
-   <span class="screen-bar"><i></i><i></i><i></i><span>pipeline / 09:00</span></span>
+  <div class="screen screen-pipeline" aria-label="Animação do pipeline de validação" data-i18n-aria="c4.aria">
+   <span class="screen-bar"><i></i><i></i><i></i><span>pipeline / duckdb</span></span>
    <div class="pipeline">
     <ol class="steps">
-     <li><b>radar</b><span data-i18n="c4.s1">8 fontes: HN, RSS, Trends…</span></li>
-     <li><b>curador</b><span data-i18n="c4.s2">tema e formato do horário</span></li>
-     <li><b>pesquisador</b><span data-i18n="c4.s3">fatos com fonte verificável</span></li>
-     <li><b>roteirista</b><span data-i18n="c4.s4">gancho, roteiro, ponto de vista</span></li>
-     <li><b>juiz</b><span data-i18n="c4.s5">outra família de modelo</span></li>
-     <li><b>render</b><span data-i18n="c4.s6">narração, legenda, trilha</span></li>
-     <li><b>publica</b><span data-i18n="c4.s7">inbox do TikTok</span></li>
+     <li><b>scan</b><span data-i18n="c4.s1">Parquet 5M × 26 colunas</span></li>
+     <li><b>detect</b><span data-i18n="c4.s2">deriva, nulos, duplicatas</span></li>
+     <li><b>rank</b><span data-i18n="c4.s3">severidade pelo impacto</span></li>
+     <li><b>contract</b><span data-i18n="c4.s4">emite YAML auto-verificado</span></li>
+     <li><b>gate</b><span data-i18n="c4.s5">bloqueia regressão no CI</span></li>
     </ol>
-    <div class="phone" aria-hidden="true">
-     <div class="phone-caption"><span class="claim" data-i18n="c4.claim">Cada fato dito no vídeo</span><span class="source" data-i18n="c4.source">sai com a fonte que o comprova</span></div>
+    <div class="phone card-out" aria-hidden="true">
+     <div class="phone-caption"><span class="claim" data-i18n="c4.claim">Contrato YAML verificado</span><span class="source" data-i18n="c4.source">25x mais rápido · 24x menos RAM</span></div>
+     <div class="phone-bar"><i></i></div>
+    </div>
+   </div>
+  </div>
+ </article>
+
+ <article class="case reveal" id="procurement-triage">
+  <div class="case-text">
+   <p class="label case-cat"><span>05</span> <span data-i18n="c5.cat">API FastAPI</span> <span class="badge" data-i18n="c5.status">61 testes em CI</span></p>
+   <h3>Procurement Triage Service</h3>
+   <p class="case-desc" data-i18n="c5.desc">API de triagem em FastAPI e Docker sobre 17.860 editais do PNCP. Extrai campos estruturados com citação exata do texto original (96,7% de cobertura) e prioriza a fila de revisão por valor esperado.</p>
+   <dl class="metrics">
+    <div><dt data-count="17860">17.860</dt><dd data-i18n="c5.m1">editais do PNCP processados</dd></div>
+    <div><dt data-count="96.7" data-decimals="1" data-suffix="%">96,7%</dt><dd data-i18n="c5.m2">cobertura textual verificada</dd></div>
+    <div><dt data-count="12.1" data-decimals="1" data-suffix=" s">12,1 s</dt><dd data-i18n="c5.m3">latência p50 (US$ 0,028/edital)</dd></div>
+   </dl>
+   <p class="stack label"><span>Python</span><span>FastAPI</span><span>Docker</span><span>Gemini API</span><span>pytest</span><span>GitHub Actions</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="https://github.com/guilhermerissondev/procurement-triage-service"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+  <div class="screen screen-pipeline" aria-label="Animação do pipeline de triagem de editais" data-i18n-aria="c5.aria">
+   <span class="screen-bar"><i></i><i></i><i></i><span>api / pncp-triage</span></span>
+   <div class="pipeline">
+    <ol class="steps">
+     <li><b>ingest</b><span data-i18n="c5.s1">17.860 editais do PNCP</span></li>
+     <li><b>extract</b><span data-i18n="c5.s2">escopo, prazo e valor</span></li>
+     <li><b>verify</b><span data-i18n="c5.s3">citação exata no texto</span></li>
+     <li><b>score</b><span data-i18n="c5.s4">fila por valor esperado</span></li>
+     <li><b>serve</b><span data-i18n="c5.s5">API FastAPI + Docker</span></li>
+    </ol>
+    <div class="phone card-out" aria-hidden="true">
+     <div class="phone-caption"><span class="claim" data-i18n="c5.claim">Extração verificável</span><span class="source" data-i18n="c5.source">US$ 0,028/edital · p50 12,1 s</span></div>
      <div class="phone-bar"><i></i></div>
     </div>
    </div>
@@ -995,7 +1026,7 @@
  "about.p2": "In my own projects, I take products from code to real use. Job Hunters is a live job-matching SaaS built with FastAPI, PostgreSQL and Next.js, with 380 tests, CI on GitHub Actions and 21 ADRs. Guia do Mercado is a Telegram bot that prices a shopping list with data from 20 supermarket chains across 508 regions of Brazil.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
- "proj.lede": "Four products I took from idea to real use: data collection, database, API, interface and deploy. You can try two of them right here, in the browser.",
+ "proj.lede": "Five systems taken from idea to real use: APIs, data validation, optimization, bots and deployment. You can test two of them right here in the browser.",
  "btn.code": "Code",
  "screen.try": "Click to try it",
  "screen.open": "Real interface, synthetic data",
@@ -1023,23 +1054,34 @@
  "c3.m2": "automated tests",
  "c3.m3": "architecture ADRs",
  "c3.live": "Open the product",
- "c4.cat": "Agents",
- "c4.status": "Autopilot",
- "c4.aria": "Animation of the agent pipeline",
- "c4.desc": "Agents that find trending topics in tech and science, research them, ground every claim in a source, write the script and render the video in Brazilian Portuguese. A judge from a different model family rejects any script without sources.",
- "c4.m1": "videos a day, no manual step",
- "c4.m2": "automated tests",
- "c4.m3": "production cost",
- "c4.arch": "Architecture",
- "c4.s1": "8 sources: HN, RSS, Trends…",
- "c4.s2": "topic and format for the slot",
- "c4.s3": "facts with verifiable sources",
- "c4.s4": "hook, script, point of view",
- "c4.s5": "different model family",
- "c4.s6": "voice, captions, music",
- "c4.s7": "TikTok inbox",
- "c4.claim": "Every fact in the video",
- "c4.source": "ships with the source that proves it",
+ "c4.cat": "Data quality",
+ "c4.status": "Open source",
+ "c4.aria": "Animation of the data validation pipeline",
+ "c4.desc": "DuckDB and Parquet data quality validator that ranks defects by real decision impact and emits self-verified YAML contracts to block silent regressions in CI.",
+ "c4.m1": "faster than ydata-profiling on 5M rows",
+ "c4.m2": "less memory on the 5M×26 benchmark",
+ "c4.m3": "precision & recall on 14 injected defects",
+ "c4.s1": "Parquet 5M × 26 columns",
+ "c4.s2": "drift, nulls, duplicates",
+ "c4.s3": "severity by decision impact",
+ "c4.s4": "emits self-verified YAML",
+ "c4.s5": "blocks regressions in CI",
+ "c4.claim": "Verified YAML contract",
+ "c4.source": "25x faster · 24x less RAM",
+ "c5.cat": "FastAPI API",
+ "c5.status": "61 CI tests",
+ "c5.aria": "Animation of the tender triage pipeline",
+ "c5.desc": "FastAPI and Docker triage API over 17,860 PNCP public-tender notices. Extracts structured fields with exact source-text citations (96.7% coverage) and prioritizes review queues by expected value.",
+ "c5.m1": "PNCP tender notices processed",
+ "c5.m2": "verified source-text coverage",
+ "c5.m3": "p50 latency ($0.028/notice)",
+ "c5.s1": "17,860 PNCP tender notices",
+ "c5.s2": "scope, deadline and value",
+ "c5.s3": "exact source-text citation",
+ "c5.s4": "expected-value triage queue",
+ "c5.s5": "FastAPI API + Docker",
+ "c5.claim": "Verifiable extraction",
+ "c5.source": "$0.028/notice · p50 12.1 s",
  "exp.label": "03 / Experience",
  "exp.h2": "Experience.",
  "exp1.when": "2026 - present",
@@ -1099,7 +1141,7 @@
  "about.p2": "En proyectos propios, llevo productos del código al uso real. Job Hunters es un SaaS de vacantes en línea, con FastAPI, PostgreSQL y Next.js, 380 pruebas, CI en GitHub Actions y 21 ADRs. Guia do Mercado es un bot de Telegram que estima la lista de compras con precios de 20 cadenas de supermercados en 508 regiones de Brasil.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
- "proj.lede": "Cuatro productos que llevé de la idea al uso real: recolección, base de datos, API, interfaz y deploy. Dos de ellos los puedes probar aquí mismo, en el navegador.",
+ "proj.lede": "Cinco sistemas que llevé de la idea al uso real: APIs, validación de datos, optimización, bots y deploy. Dos de ellos los puedes probar aquí mismo, en el navegador.",
  "btn.code": "Código",
  "screen.try": "Haz clic para probar",
  "screen.open": "Interfaz real, datos sintéticos",
@@ -1127,23 +1169,34 @@
  "c3.m2": "pruebas automatizadas",
  "c3.m3": "ADRs de arquitectura",
  "c3.live": "Abrir el producto",
- "c4.cat": "Agentes",
- "c4.status": "Piloto automático",
- "c4.aria": "Animación del pipeline de agentes",
- "c4.desc": "Agentes que encuentran el tema del momento en tecnología y ciencia, investigan, anclan cada afirmación en una fuente, escriben el guion y producen el video en portugués. Un juez de otra familia de modelos rechaza el guion sin fuentes.",
- "c4.m1": "videos al día, sin paso manual",
- "c4.m2": "pruebas automatizadas",
- "c4.m3": "de costo de producción",
- "c4.arch": "Arquitectura",
- "c4.s1": "8 fuentes: HN, RSS, Trends…",
- "c4.s2": "tema y formato del horario",
- "c4.s3": "hechos con fuente verificable",
- "c4.s4": "gancho, guion, punto de vista",
- "c4.s5": "otra familia de modelos",
- "c4.s6": "narración, subtítulos, música",
- "c4.s7": "bandeja de TikTok",
- "c4.claim": "Cada hecho del video",
- "c4.source": "sale con la fuente que lo comprueba",
+ "c4.cat": "Calidad de datos",
+ "c4.status": "Código abierto",
+ "c4.aria": "Animación del pipeline de validación",
+ "c4.desc": "Validador de calidad de datos en DuckDB y Parquet que clasifica defectos por impacto en la decisión y emite contratos YAML autoverificados para bloquear regresiones silenciosas en CI.",
+ "c4.m1": "más rápido que ydata-profiling en 5M filas",
+ "c4.m2": "menos memoria en el benchmark 5M×26",
+ "c4.m3": "precisión y recall en 14 defectos inyectados",
+ "c4.s1": "Parquet 5M × 26 columnas",
+ "c4.s2": "deriva, nulos, duplicados",
+ "c4.s3": "severidad por impacto",
+ "c4.s4": "emite YAML autoverificado",
+ "c4.s5": "bloquea regresiones en CI",
+ "c4.claim": "Contrato YAML verificado",
+ "c4.source": "25x más rápido · 24x menos RAM",
+ "c5.cat": "API FastAPI",
+ "c5.status": "61 tests en CI",
+ "c5.aria": "Animación del pipeline de triaje",
+ "c5.desc": "API de triaje en FastAPI y Docker sobre 17.860 licitaciones del PNCP. Extrae campos estructurados con citas exactas del texto original (96,7% de cobertura) y prioriza la cola por valor esperado.",
+ "c5.m1": "licitaciones del PNCP procesadas",
+ "c5.m2": "cobertura textual verificada",
+ "c5.m3": "latencia p50 (US$ 0,028/pliego)",
+ "c5.s1": "17.860 licitaciones del PNCP",
+ "c5.s2": "alcance, plazo y valor",
+ "c5.s3": "cita exacta en el texto",
+ "c5.s4": "cola por valor esperado",
+ "c5.s5": "API FastAPI + Docker",
+ "c5.claim": "Extracción verificable",
+ "c5.source": "US$ 0,028/pliego · p50 12,1 s",
  "exp.label": "03 / Experiencia",
  "exp.h2": "Experiencia.",
  "exp1.when": "2026 - actual",
@@ -1261,7 +1314,7 @@
  }
  select.addEventListener("change", () => document.querySelectorAll("[data-count]").forEach((el) => formatCount(el, Number(el.dataset.count))));
 
- // Pipeline do TikTok: acende uma etapa por vez e, no fim, mostra a legenda com fonte
+ // Pipeline animado: acende uma etapa por vez e, no fim, mostra o cartão verificado
  function runPipeline(box) {
  const steps = [...box.querySelectorAll(".steps li")];
  const phone = box.querySelector(".phone");
