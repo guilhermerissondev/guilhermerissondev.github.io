@@ -248,7 +248,8 @@
  line-height: 1.3;
  }
  .hero .actions { margin-top: 22px; }
- .hero .metrics { margin-top: 24px; max-width: 520px; }
+ .hero .hero-stack { margin: 14px 0 0; color: var(--muted); }
+ .hero .metrics { margin-top: 22px; max-width: 520px; }
  .portrait {
  display: flex;
  align-items: flex-end;
@@ -608,8 +609,9 @@
  .js h1 .line { display: block; overflow: hidden; }
  .js h1 .line > span { display: inline-block; transform: translateY(105%); animation: rise 1s cubic-bezier(.2, .8, .2, 1) forwards; }
  .js h1 .line:nth-child(2) > span { animation-delay: .12s; }
- .js .hero .intro, .js .hero .label, .js .hero .actions, .js .hero .metrics { opacity: 0; animation: fade .9s ease .45s forwards; }
+ .js .hero .intro, .js .hero .label, .js .hero .actions, .js .hero .hero-stack, .js .hero .metrics { opacity: 0; animation: fade .9s ease .45s forwards; }
  .js .hero .actions { animation-delay: .6s; }
+ .js .hero .hero-stack { animation-delay: .68s; }
  .js .hero .metrics { animation-delay: .75s; }
  .js .portrait img { opacity: 0; transform-origin: 50% 100%; animation: unveil 2s cubic-bezier(.33, 1, .68, 1) .3s forwards; }
  .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s cubic-bezier(.2, .8, .2, 1); }
@@ -626,7 +628,7 @@
  }
 
  @media (prefers-reduced-motion: reduce) {
- .js h1 .line > span, .js .hero .intro, .js .hero .label, .js .hero .actions, .js .hero .metrics, .js .portrait img { animation: none; transform: none; opacity: 1; clip-path: none; }
+ .js h1 .line > span, .js .hero .intro, .js .hero .label, .js .hero .actions, .js .hero .hero-stack, .js .hero .metrics, .js .portrait img { animation: none; transform: none; opacity: 1; clip-path: none; }
  .js .reveal, .js .case.reveal .screen { opacity: 1; transform: none; transition: none; }
  .screen-view img, .btn::before, .screen, .nav a::after, .theme i, .metrics dt, .arrow { transition: none; }
  .screen:hover, .js .case.reveal.in .screen:hover, a.row:hover .arrow, .btn:hover [aria-hidden] { transform: none; }
@@ -697,7 +699,8 @@
  <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Software Engineer · Remoto (Brasil)</span></p>
  <h1><span class="line"><span>Guilherme</span></span><span class="line"><span>Risson</span></span></h1>
  <div class="hero-foot">
- <p class="intro" data-i18n="hero.intro">Na Vitru Educação, criei e mantenho o sistema que aloca cerca de 200 docentes em mais de 350 turmas por módulo. Com Python, FastAPI e OR-Tools, a alocação passou de semanas em planilhas a minutos.</p>
+ <p class="intro" data-i18n="hero.intro">Construo aplicações web, APIs, sistemas de dados e IA aplicada em produção. Na Vitru Educação, criei o sistema em FastAPI, React e OR-Tools que levou a alocação de ~200 docentes em 350+ turmas de semanas em planilhas a minutos.</p>
+ <p class="label hero-stack">Python · TypeScript · FastAPI · React / Next.js · PostgreSQL · Docker · GCP · LLMs / RAG</p>
  <div class="actions">
  <a class="btn btn-primary" href="#teacher-allocation" data-i18n="hero.optimizer">Ver o otimizador</a>
  <a class="btn" href="#job-hunters" data-i18n="hero.jobs">Explorar o Job Hunters</a>
@@ -724,7 +727,7 @@
  <h2 class="reveal" data-i18n="about.h2">Software, Dados<br>&amp; IA em produção.</h2>
  <div class="cols reveal">
  <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também construí o pipeline que projeta a base de alunos de 2027: junta mais de 26 milhões de linhas de fontes acadêmicas e comerciais, reprocessa só o que mudou e só publica depois de passar por 50 checagens automáticas.</p>
- <p data-i18n="about.p2">Nos projetos próprios, levo produtos do código ao uso real. O Job Hunters é um SaaS de vagas no ar, com FastAPI, PostgreSQL e Next.js, 380 testes, CI no GitHub Actions e 21 ADRs. O Guia do Mercado é um bot de Telegram que estima a lista de compras com preços de 20 redes de supermercado em 508 regiões do país.</p>
+ <p data-i18n="about.p2">Nos projetos próprios, levo produtos do código ao uso real: Job Hunters (SaaS de vagas com FastAPI, PostgreSQL/pgvector e Next.js, 380 testes e 21 ADRs), Social Dev (rede social federada em monorepo TypeScript com Next.js, Hono, PostgreSQL e Docker) e Guia do Mercado (bot de Telegram em 508 regiões do IBGE).</p>
  </div>
  <p class="stack label">
  <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Docker</span><span>GCP</span><span>pytest</span><span>GitHub Actions</span><span>pgvector</span><span>DuckDB</span><span>Parquet</span><span>OR-Tools</span><span>LLM</span>
@@ -1061,12 +1064,12 @@
  "hero.m1": "instructors assigned per module at Vitru",
  "hero.m2": "classes per module at Vitru",
  "hero.m3": "checks on the student forecast",
- "hero.intro": "At Vitru Educação, I built and maintain the system that assigns about 200 instructors to over 350 classes per module. With Python, FastAPI and OR-Tools, allocation went from weeks in spreadsheets to minutes.",
+ "hero.intro": "I build web applications, APIs, data systems, and applied AI in production. At Vitru Educação, I built the FastAPI, React, and OR-Tools system that cut scheduling ~200 instructors across 350+ classes from weeks in spreadsheets to minutes.",
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
  "about.h2": "Software, Data<br>&amp; AI in production.",
  "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also built the pipeline that forecasts the 2027 student base: it brings together more than 26 million rows from academic and commercial sources, reprocesses only what changed and publishes only after passing 50 automated checks.",
- "about.p2": "In my own projects, I take products from code to real use. Job Hunters is a live job-matching SaaS built with FastAPI, PostgreSQL and Next.js, with 380 tests, CI on GitHub Actions and 21 ADRs. Guia do Mercado is a Telegram bot that prices a shopping list with data from 20 supermarket chains across 508 regions of Brazil.",
+ "about.p2": "In my own projects, I take products from code to real use: Job Hunters (live job-matching SaaS with FastAPI, PostgreSQL/pgvector, and Next.js, 380 tests, and 21 ADRs), Social Dev (federated social network in a TypeScript monorepo with Next.js, Hono, PostgreSQL, and Docker), and Guia do Mercado (Telegram bot across 508 IBGE regions).",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
  "proj.lede": "Six systems taken from idea to real use: APIs, data validation, optimization, bots, modular architecture and deployment. You can test two of them right here in the browser.",
@@ -1194,12 +1197,12 @@
  "hero.m1": "docentes asignados por módulo en Vitru",
  "hero.m2": "clases por módulo en Vitru",
  "hero.m3": "verificaciones de la proyección de alumnos",
- "hero.intro": "En Vitru Educação desarrollé y mantengo el sistema que asigna unos 200 docentes a más de 350 clases por módulo. Con Python, FastAPI y OR-Tools, la asignación pasó de semanas en hojas de cálculo a minutos.",
+ "hero.intro": "Construyo aplicaciones web, APIs, sistemas de datos e IA aplicada en producción. En Vitru Educação creé el sistema en FastAPI, React y OR-Tools que redujo la asignación de ~200 docentes en 350+ clases de semanas en hojas de cálculo a minutos.",
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
  "about.h2": "Software, Datos<br>&amp; IA en producción.",
  "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También construí el pipeline que proyecta la base de alumnos de 2027: reúne más de 26 millones de filas de fuentes académicas y comerciales, reprocesa solo lo que cambió y solo publica después de pasar 50 verificaciones automáticas.",
- "about.p2": "En proyectos propios, llevo productos del código al uso real. Job Hunters es un SaaS de vacantes en línea, con FastAPI, PostgreSQL y Next.js, 380 pruebas, CI en GitHub Actions y 21 ADRs. Guia do Mercado es un bot de Telegram que estima la lista de compras con precios de 20 cadenas de supermercados en 508 regiones de Brasil.",
+ "about.p2": "En proyectos propios llevo productos del código al uso real: Job Hunters (SaaS de vacantes con FastAPI, PostgreSQL/pgvector y Next.js, 380 pruebas y 21 ADRs), Social Dev (red social federada en monorepo TypeScript con Next.js, Hono, PostgreSQL y Docker) y Guia do Mercado (bot de Telegram en 508 regiones del IBGE).",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
  "proj.lede": "Seis sistemas que llevé de la idea al uso real: APIs, validación de datos, optimización, bots, arquitectura modular y deploy. Dos de ellos los puedes probar aquí mismo, en el navegador.",
