@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guilherme Risson · Software Engineer</title>
-<meta name="description" content="Software Engineer em Python, TypeScript, FastAPI, React, PostgreSQL, Docker e GCP. Aplicações web, sistemas de dados e IA aplicada em produção. Remoto (Brasil).">
+<title>Guilherme Risson · Engenheiro de Dados (Data Engineer)</title>
+<meta name="description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines em escala, qualidade de dados e IA aplicada em produção com Python, SQL, DuckDB, PostgreSQL, Docker e GCP. Remoto (Brasil).">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://guilhermerissondev.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
 <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Guilherme Risson · Software Engineer">
-<meta property="og:description" content="Software Engineer em Python, TypeScript, FastAPI, React, PostgreSQL, Docker e GCP. Aplicações web, sistemas de dados e IA aplicada em produção.">
+<meta property="og:title" content="Guilherme Risson · Engenheiro de Dados (Data Engineer)">
+<meta property="og:description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines em escala, qualidade de dados e IA aplicada em produção com Python, SQL, DuckDB, PostgreSQL, Docker e GCP.">
 <meta property="og:url" content="https://guilhermerissondev.github.io/">
 <meta property="og:image" content="https://guilhermerissondev.github.io/og/portfolio.png">
 <meta property="og:image:width" content="1200">
@@ -27,14 +27,14 @@
  "@context": "https://schema.org",
  "@type": "Person",
  "name": "Guilherme Risson",
- "jobTitle": "Software Engineer",
+ "jobTitle": "Engenheiro de Dados (Data Engineer)",
  "url": "https://guilhermerissondev.github.io/",
  "image": "https://guilhermerissondev.github.io/guilherme-risson.jpg",
  "email": "mailto:guilhermerisson@icloud.com",
  "address": { "@type": "PostalAddress", "addressLocality": "Maringá", "addressRegion": "PR", "addressCountry": "BR" },
  "worksFor": { "@type": "Organization", "name": "Vitru Educação" },
  "sameAs": ["https://www.linkedin.com/in/guilhermerisson/", "https://github.com/guilhermerissondev"],
- "knowsAbout": ["Python", "FastAPI", "PostgreSQL", "DuckDB", "Docker", "Google Cloud Platform (GCP)", "SQLAlchemy", "TypeScript", "React", "Next.js", "Microsoft SQL Server", "OR-Tools", "CI/CD", "GitHub Actions", "RAG", "LLMs"]
+ "knowsAbout": ["Python", "SQL", "Data Engineering", "DuckDB", "Parquet", "PostgreSQL", "pgvector", "Microsoft SQL Server", "ETL", "Data Modeling", "Data Quality", "Docker", "Google Cloud Platform (GCP)", "CI/CD", "GitHub Actions", "FastAPI", "OR-Tools", "RAG", "LLMs"]
 }
 </script>
 
@@ -339,11 +339,12 @@
  .highlights {
  display: grid;
  grid-template-columns: repeat(3, minmax(0, 1fr));
+ row-gap: 28px;
  margin: 0;
  padding: 22px var(--pad) 40px calc(var(--pad) + 148px);
  }
  .highlights > div { padding: 18px 22px 0 0; border-top: 1px solid var(--rule); }
- .highlights > div + div { padding-left: 22px; border-left: 1px solid var(--rule); }
+ .highlights > div:not(:nth-child(3n+1)) { padding-left: 22px; border-left: 1px solid var(--rule); }
  .highlights .label { margin: 0; color: var(--muted); }
  .highlights .hl-num {
  margin: 14px 0 0;
@@ -387,9 +388,9 @@
  .row > :not(.arrow) { grid-column: 1; }
  .row .arrow { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
 
- .highlights { grid-template-columns: 1fr; padding-top: 10px; padding-bottom: 28px; }
+ .highlights { grid-template-columns: 1fr; row-gap: 0; padding-top: 10px; padding-bottom: 28px; }
  .highlights > div { padding: 18px 0 22px; }
- .highlights > div + div { padding-left: 0; border-left: 0; }
+ .highlights > div:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; }
  .highlights > div:last-child { padding-bottom: 0; }
  }
 
@@ -666,7 +667,7 @@
  <div class="opening-bottom">
   <div class="opening-stack" aria-label="Principais tecnologias" data-i18n-aria="intro.stack">
    <ul class="opening-technologies">
-    <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>DuckDB</li><li>Docker</li><li>GCP</li><li>TypeScript</li><li>React</li><li>GitHub Actions</li>
+    <li>Python</li><li>SQL</li><li>DuckDB</li><li>Parquet</li><li>PostgreSQL</li><li>SQL Server</li><li>Docker</li><li>GCP</li><li>GitHub Actions</li><li>FastAPI</li>
    </ul>
   </div>
  </div>
@@ -675,7 +676,7 @@
 
 <div class="progress" aria-hidden="true"></div>
 <header class="top" id="topo">
- <a class="label brand" href="#topo"><span>Guilherme Risson</span> <span class="role" data-i18n="top.role">Software Engineer</span></a>
+ <a class="label brand" href="#topo"><span>Guilherme Risson</span> <span class="role" data-i18n="top.role">Engenheiro de Dados</span></a>
  <nav class="nav label" aria-label="Seções" data-i18n-aria="nav.aria">
  <a href="#projetos" data-i18n="nav.proj">Projetos</a>
  <a href="#experiencia" data-i18n="nav.exp">Experiência</a>
@@ -696,19 +697,19 @@
 
 <div class="hero">
  <div class="hero-text">
- <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Software Engineer · Remoto (Brasil)</span></p>
+ <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Engenheiro de Dados · Remoto (Brasil) / Navegantes–Itajaí, SC</span></p>
  <h1><span class="line"><span>Guilherme</span></span><span class="line"><span>Risson</span></span></h1>
  <div class="hero-foot">
- <p class="intro" data-i18n="hero.intro">Desenvolvo aplicações web, APIs, sistemas de dados e recursos de IA em produção. Na Vitru Educação, criei o sistema em FastAPI, React e OR-Tools que passou a alocação de cerca de 200 docentes em 350+ turmas de semanas em planilhas para minutos.</p>
- <p class="label hero-stack">Python · TypeScript · FastAPI · React / Next.js · PostgreSQL · Docker · GCP · LLMs / RAG</p>
+ <p class="intro" data-i18n="hero.intro">Projeto e mantenho pipelines de dados em escala, arquiteturas auditáveis, qualidade de dados e sistemas com IA em produção. Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 (26M+ linhas em camadas Bronze/Silver/Gold com 50 validações automáticas) e o sistema de alocação docente que passou semanas em planilhas para minutos.</p>
+ <p class="label hero-stack">Python · SQL · DuckDB · Parquet · PostgreSQL · SQL Server · Docker · GCP · CI/CD · LLMs / RAG</p>
  <div class="actions">
- <a class="btn btn-primary" href="#teacher-allocation" data-i18n="hero.optimizer">Ver o otimizador</a>
- <a class="btn" href="#job-hunters" data-i18n="hero.jobs">Explorar o Job Hunters</a>
+ <a class="btn btn-primary" href="#experiencia" data-i18n="hero.vitru">Ver entregas na Vitru</a>
+ <a class="btn" href="#teacher-allocation" data-i18n="hero.optimizer">Testar demo ao vivo</a>
  </div>
  <dl class="metrics reveal">
- <div><dt data-count="200" data-prefix="~">~200</dt><dd data-i18n="hero.m1">docentes alocados por módulo na Vitru</dd></div>
- <div><dt data-count="350" data-prefix="&gt;">&gt;350</dt><dd data-i18n="hero.m2">turmas por módulo na Vitru</dd></div>
- <div><dt data-count="50">50</dt><dd data-i18n="hero.m3">verificações na projeção da base de alunos</dd></div>
+ <div><dt data-count="26" data-suffix="M+">26M+</dt><dd data-i18n="hero.m1">linhas integradas na projeção 2027 da Vitru</dd></div>
+ <div><dt data-count="50">50</dt><dd data-i18n="hero.m2">checagens automáticas antes da publicação</dd></div>
+ <div><dt data-count="200" data-prefix="~">~200</dt><dd data-i18n="hero.m3">docentes alocados em 350+ turmas por módulo</dd></div>
  </dl>
  </div>
  </div>
@@ -724,13 +725,13 @@
 <section id="sobre">
  <p class="label reveal" data-i18n="about.label">01 / Sobre</p>
  <div class="body">
- <h2 class="reveal" data-i18n="about.h2">Software, Dados<br>&amp; IA em produção.</h2>
+ <h2 class="reveal" data-i18n="about.h2">Engenharia de Dados,<br>Software &amp; IA em produção.</h2>
  <div class="cols reveal">
- <p data-i18n="about.p1">Na Vitru, desenvolvi e mantenho em produção um otimizador com FastAPI, React e OR-Tools que distribui cerca de 200 docentes em mais de 350 turmas por módulo em minutos. Também construí o pipeline que projeta a base de alunos de 2027: junta mais de 26 milhões de linhas de fontes acadêmicas e comerciais, reprocessa só o que mudou e só publica depois de passar por 50 checagens automáticas.</p>
- <p data-i18n="about.p2">Nos projetos próprios, coloco software no ar para uso real: Job Hunters (SaaS de vagas com FastAPI, PostgreSQL/pgvector e Next.js, 380 testes e 21 ADRs), Social Dev (rede social federada em monorepo TypeScript com Next.js, Hono, PostgreSQL e Docker) e Guia do Mercado (bot de Telegram em 508 regiões do IBGE).</p>
+ <p data-i18n="about.p1">Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 em Python, DuckDB e Parquet (26M+ linhas em camadas Bronze/Silver/Gold, cache incremental por hash e 50 checagens automáticas), o pipeline auditável de matrizes curriculares em SQL Server (6 layouts e 4 camadas de validação), a migração de auditorias de 1M a 40M+ linhas de Power Query para Python, a redução do WAPE preditivo de 0,44 para 0,20 e o sistema web de alocação docente (FastAPI, OR-Tools e React/TS).</p>
+ <p data-i18n="about.p2">Nos projetos próprios, foco em qualidade, ingestão e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x mais rápido que ydata-profiling), Procurement Triage (17.860 editais do PNCP em FastAPI/Docker), Job Hunters (~98 mil vagas de 649 fontes com pgvector, 380 testes e 21 ADRs) e Guia do Mercado (316 mil preços/semana). Essa disciplina vem também de 3,5 anos na Linoforte Móveis com parametrização CAD/CAM (Libellula), corte CNC e controle de qualidade.</p>
  </div>
  <p class="stack label">
- <span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Docker</span><span>GCP</span><span>pytest</span><span>GitHub Actions</span><span>pgvector</span><span>DuckDB</span><span>Parquet</span><span>OR-Tools</span><span>LLM</span>
+ <span>Python</span><span>SQL</span><span>DuckDB</span><span>Parquet</span><span>PostgreSQL</span><span>SQL Server</span><span>Docker</span><span>GCP</span><span>GitHub Actions</span><span>pytest</span><span>FastAPI</span><span>pgvector</span><span>OR-Tools</span><span>LLM / RAG</span><span>TypeScript</span><span>React</span>
  </p>
  </div>
 </section>
@@ -739,83 +740,13 @@
  <p class="label reveal" data-i18n="proj.label">02 / Projetos</p>
  <div class="body">
  <h2 class="reveal" data-i18n="proj.h2">Feitos de<br>ponta a ponta.</h2>
- <p class="lede reveal" data-i18n="proj.lede">Seis sistemas que levei da ideia ao uso real: APIs, validação de dados, otimização, bots, arquitetura modular e deploy. Dois deles você testa aqui mesmo, no navegador.</p>
+ <p class="lede reveal" data-i18n="proj.lede">Seis sistemas de Engenharia de Dados, qualidade, otimização e IA aplicada em uso real: pipelines auditáveis, APIs, contratos de dados e arquitetura modular. Dois deles você testa aqui mesmo, no navegador.</p>
 
  <div class="cases">
 
- <article class="case reveal" id="teacher-allocation">
-  <div class="case-text">
-   <p class="label case-cat"><span>01</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
-   <h3>Teacher Allocation Optimizer</h3>
-   <p class="case-desc" data-i18n="c2.desc">Desenvolvi a API em FastAPI que recebe a planilha, valida os dados e aciona o OR-Tools. Por exemplo, um docente disponível apenas de manhã não pode cobrir uma turma à noite. O resultado mostra as alocações e as ofertas descobertas para a equipe revisar.</p>
-   <dl class="metrics">
-    <div><dt data-count="93.8" data-decimals="1" data-suffix="%">93,8%</dt><dd data-i18n="c2.m1">das ofertas cobertas na base de demonstração</dd></div>
-    <div><dt data-count="2.2" data-decimals="1" data-suffix=" s">2,2 s</dt><dd data-i18n="c2.m2">para a solução ótima</dd></div>
-    <div><dt data-count="402">402</dt><dd data-i18n="c2.m3">ofertas e 222 docentes</dd></div>
-   </dl>
-   <p class="stack label"><span>FastAPI</span><span>OR-Tools CP-SAT</span><span>React</span><span>TypeScript</span><span>SQLite</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="demo/teacher-allocation/#/processamento"><span data-i18n="c2.live">Abrir a aplicação</span> <span aria-hidden="true">→</span></a>
-    <a class="btn" href="https://github.com/guilhermerissondev/teacher-allocation-optimizer" data-i18n="btn.code">Código</a>
-    <a class="btn" href="https://github.com/guilhermerissondev/teacher-allocation-optimizer/blob/main/docs/00_VISAO_EXECUTIVA.md" data-i18n="c2.docs">Docs</a>
-   </div>
-  </div>
-  <a class="screen screen-scroll" href="demo/teacher-allocation/#/dashboard" aria-label="Abrir a demo do Teacher Allocation">
-   <span class="screen-bar"><i></i><i></i><i></i><span>demo / teacher-allocation</span></span>
-   <span class="screen-view"><img src="img/teacher-allocation.webp" width="1200" height="2000" loading="lazy" alt="Dashboard da alocação: 93,8% de cobertura, docentes utilizados e demanda por etapa"></span>
-   <span class="screen-cta label" data-i18n="screen.open">Interface real, base sintética</span>
-  </a>
- </article>
-
- <article class="case reveal" id="job-hunters">
-  <div class="case-text">
-   <p class="label case-cat"><span>02</span> <span data-i18n="c3.cat">SaaS</span> <span class="badge" data-i18n="c3.status">No ar</span></p>
-   <h3>Job Hunters</h3>
-   <p class="case-desc" data-i18n="c3.desc">Criei o Job Hunters para mostrar por que uma vaga combina com um currículo. A aplicação coleta anúncios e relaciona os requisitos a trechos da experiência. Em um exemplo fictício, uma vaga pede FastAPI e a recomendação destaca “desenvolvi uma API de matrículas com FastAPI”.</p>
-   <dl class="metrics">
-    <div><dt data-count="98" data-prefix="~" data-suffix=" mil" data-suffix-en="k">~98 mil</dt><dd data-i18n="c3.m1">vagas de 649 fontes no registro de nov/2026</dd></div>
-    <div><dt data-count="380">380</dt><dd data-i18n="c3.m2">testes automatizados</dd></div>
-    <div><dt data-count="21">21</dt><dd data-i18n="c3.m3">ADRs de arquitetura</dd></div>
-   </dl>
-   <p class="stack label"><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>Next.js</span><span>LLM</span><span>GitHub Actions</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="https://job-hunters-ebon.vercel.app"><span data-i18n="c3.live">Abrir o produto</span> <span aria-hidden="true">→</span></a>
-   </div>
-  </div>
-  <a class="screen screen-scroll" href="https://job-hunters-ebon.vercel.app" aria-label="Abrir o Job Hunters">
-   <span class="screen-bar"><i></i><i></i><i></i><span>job-hunters-ebon.vercel.app</span></span>
-   <span class="screen-view"><img src="img/job-hunters.webp" width="1200" height="2250" loading="lazy" alt="Página do Job Hunters: vagas encontradas, agentes de coleta, carreira e currículo"></span>
-   <span class="screen-cta label" data-i18n="screen.live">Produto no ar</span>
-  </a>
- </article>
-
- <article class="case reveal" id="guia-do-mercado">
-  <div class="case-text">
-   <p class="label case-cat"><span>03</span> <span data-i18n="c1.cat">Bot de Telegram</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
-   <h3>Guia do Mercado</h3>
-   <p class="case-desc" data-i18n="c1.desc">Você manda a lista de compras numa mensagem e o bot devolve o preço econômico, típico e premium de cada item nos mercados da sua região. A lista é compartilhada: quem está no mercado marca o que pegou e o total se atualiza.</p>
-   <dl class="metrics">
-    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
-    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
-    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
-   </dl>
-   <p class="stack label"><span>Python</span><span>TypeScript</span><span>grammY</span><span>PostgreSQL</span><span>pg_cron</span><span>Supabase</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
-    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
-    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
-   </div>
-  </div>
-  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
-   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
-   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
-   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
-  </a>
- </article>
-
  <article class="case reveal" id="silent-data-defects">
   <div class="case-text">
-   <p class="label case-cat"><span>04</span> <span data-i18n="c4.cat">Qualidade de dados</span> <span class="badge" data-i18n="c4.status">Código aberto</span></p>
+   <p class="label case-cat"><span>01</span> <span data-i18n="c4.cat">Qualidade de dados</span> <span class="badge" data-i18n="c4.status">Código aberto</span></p>
    <h3>Silent Data Defects</h3>
    <p class="case-desc" data-i18n="c4.desc">Validador de qualidade de dados em DuckDB e Parquet que ranqueia defeitos pelo impacto real na decisão e emite contratos YAML auto-verificados para bloquear regressões silenciosas em CI.</p>
    <dl class="metrics">
@@ -848,7 +779,7 @@
 
  <article class="case reveal" id="procurement-triage">
   <div class="case-text">
-   <p class="label case-cat"><span>05</span> <span data-i18n="c5.cat">API FastAPI</span> <span class="badge" data-i18n="c5.status">61 testes em CI</span></p>
+   <p class="label case-cat"><span>02</span> <span data-i18n="c5.cat">API FastAPI</span> <span class="badge" data-i18n="c5.status">61 testes em CI</span></p>
    <h3>Procurement Triage Service</h3>
    <p class="case-desc" data-i18n="c5.desc">API de triagem em FastAPI e Docker sobre 17.860 editais do PNCP. Extrai campos estruturados com citação exata do texto original (96,7% de cobertura) e prioriza a fila de revisão por valor esperado.</p>
    <dl class="metrics">
@@ -877,6 +808,76 @@
     </div>
    </div>
   </div>
+ </article>
+
+ <article class="case reveal" id="teacher-allocation">
+  <div class="case-text">
+   <p class="label case-cat"><span>03</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
+   <h3>Teacher Allocation Optimizer</h3>
+   <p class="case-desc" data-i18n="c2.desc">Desenvolvi a API em FastAPI que recebe a planilha, valida os dados e aciona o OR-Tools. Por exemplo, um docente disponível apenas de manhã não pode cobrir uma turma à noite. O resultado mostra as alocações e as ofertas descobertas para a equipe revisar.</p>
+   <dl class="metrics">
+    <div><dt data-count="93.8" data-decimals="1" data-suffix="%">93,8%</dt><dd data-i18n="c2.m1">das ofertas cobertas na base de demonstração</dd></div>
+    <div><dt data-count="2.2" data-decimals="1" data-suffix=" s">2,2 s</dt><dd data-i18n="c2.m2">para a solução ótima</dd></div>
+    <div><dt data-count="402">402</dt><dd data-i18n="c2.m3">ofertas e 222 docentes</dd></div>
+   </dl>
+   <p class="stack label"><span>FastAPI</span><span>OR-Tools CP-SAT</span><span>React</span><span>TypeScript</span><span>SQLite</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="demo/teacher-allocation/#/processamento"><span data-i18n="c2.live">Abrir a aplicação</span> <span aria-hidden="true">→</span></a>
+    <a class="btn" href="https://github.com/guilhermerissondev/teacher-allocation-optimizer" data-i18n="btn.code">Código</a>
+    <a class="btn" href="https://github.com/guilhermerissondev/teacher-allocation-optimizer/blob/main/docs/00_VISAO_EXECUTIVA.md" data-i18n="c2.docs">Docs</a>
+   </div>
+  </div>
+  <a class="screen screen-scroll" href="demo/teacher-allocation/#/dashboard" aria-label="Abrir a demo do Teacher Allocation">
+   <span class="screen-bar"><i></i><i></i><i></i><span>demo / teacher-allocation</span></span>
+   <span class="screen-view"><img src="img/teacher-allocation.webp" width="1200" height="2000" loading="lazy" alt="Dashboard da alocação: 93,8% de cobertura, docentes utilizados e demanda por etapa"></span>
+   <span class="screen-cta label" data-i18n="screen.open">Interface real, base sintética</span>
+  </a>
+ </article>
+
+ <article class="case reveal" id="job-hunters">
+  <div class="case-text">
+   <p class="label case-cat"><span>04</span> <span data-i18n="c3.cat">SaaS</span> <span class="badge" data-i18n="c3.status">No ar</span></p>
+   <h3>Job Hunters</h3>
+   <p class="case-desc" data-i18n="c3.desc">Pipeline de dados e matching com IA: coleta diária e deduplicação multi-fonte de ~98 mil vagas em 649 fontes, extração verificável de requisitos, busca vetorial em PostgreSQL/pgvector e 380 testes automatizados (21 ADRs).</p>
+   <dl class="metrics">
+    <div><dt data-count="98" data-prefix="~" data-suffix=" mil" data-suffix-en="k">~98 mil</dt><dd data-i18n="c3.m1">vagas de 649 fontes no registro de nov/2026</dd></div>
+    <div><dt data-count="380">380</dt><dd data-i18n="c3.m2">testes automatizados</dd></div>
+    <div><dt data-count="21">21</dt><dd data-i18n="c3.m3">ADRs de arquitetura</dd></div>
+   </dl>
+   <p class="stack label"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>LLM</span><span>GitHub Actions</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="https://job-hunters-ebon.vercel.app"><span data-i18n="c3.live">Abrir o produto</span> <span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+  <a class="screen screen-scroll" href="https://job-hunters-ebon.vercel.app" aria-label="Abrir o Job Hunters">
+   <span class="screen-bar"><i></i><i></i><i></i><span>job-hunters-ebon.vercel.app</span></span>
+   <span class="screen-view"><img src="img/job-hunters.webp" width="1200" height="2250" loading="lazy" alt="Página do Job Hunters: vagas encontradas, agentes de coleta, carreira e currículo"></span>
+   <span class="screen-cta label" data-i18n="screen.live">Produto no ar</span>
+  </a>
+ </article>
+
+ <article class="case reveal" id="guia-do-mercado">
+  <div class="case-text">
+   <p class="label case-cat"><span>05</span> <span data-i18n="c1.cat">Pipeline + Bot</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
+   <h3>Guia do Mercado</h3>
+   <p class="case-desc" data-i18n="c1.desc">Pipeline semanal em Python + PostgreSQL/Supabase que coleta e normaliza ~316 mil preços em 508 regiões do IBGE e 20 redes, servindo faixas de preço em tempo real por lista compartilhada no Telegram.</p>
+   <dl class="metrics">
+    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
+    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
+    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
+   </dl>
+   <p class="stack label"><span>Python</span><span>PostgreSQL</span><span>Supabase</span><span>pg_cron</span><span>TypeScript</span><span>grammY</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
+    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
+    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
+   </div>
+  </div>
+  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
+   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
+   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
+   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
+  </a>
  </article>
 
  <article class="case reveal" id="social-dev">
@@ -926,34 +927,46 @@
  <div class="row">
  <span class="label" data-i18n="exp1.when">2026 - hoje</span>
  <h3>Vitru Educação</h3>
- <p data-i18n="exp1.role">Analista de Dados Pleno, Planejamento Acadêmico. Na prática, desenvolvo e mantenho os sistemas abaixo.</p>
+ <p data-i18n="exp1.role">Analista de Dados Pleno, Planejamento Acadêmico. Atuação voltada a Engenharia de Dados, automação de processos e sistemas de decisão em produção.</p>
  <span></span>
  </div>
  <div class="highlights">
  <div>
- <p class="label" data-i18n="exp1.h1">Alocação docente</p>
- <p class="hl-num" data-count="200" data-prefix="~">~200</p>
- <p class="hl-text" data-i18n="exp1.d1">docentes distribuídos em mais de 350 turmas por módulo, em minutos. Antes, o trabalho levava semanas em planilha.</p>
- <p class="stack label"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>OR-Tools</span></p>
- </div>
- <div>
- <p class="label" data-i18n="exp1.h2">Base de alunos 2027</p>
- <p class="hl-num" data-count="50">50</p>
- <p class="hl-text" data-i18n="exp1.d2">checagens automáticas antes de publicar a projeção, sobre mais de 26 milhões de linhas de fontes acadêmicas e comerciais.</p>
+ <p class="label" data-i18n="exp1.h1">Base de alunos 2027</p>
+ <p class="hl-num" data-count="26" data-suffix="M+">26M+</p>
+ <p class="hl-text" data-i18n="exp1.d1">linhas integradas de 10+ fontes em camadas Bronze/Silver/Gold, com cache incremental por hash e 50 checagens automáticas antes da publicação.</p>
  <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span></p>
  </div>
  <div>
- <p class="label" data-i18n="exp1.h3">Matrizes curriculares</p>
+ <p class="label" data-i18n="exp1.h2">Matrizes curriculares</p>
  <p class="hl-num" data-count="6">6</p>
- <p class="hl-text" data-i18n="exp1.d3">layouts de entrada processados com 4 camadas de validação e histórico auditável durante a adequação ao Novo Marco Regulatório (entregue e concluído).</p>
+ <p class="hl-text" data-i18n="exp1.d2">layouts processados com 4 camadas de validação e histórico auditável durante o Novo Marco Regulatório (entregue e encerrado com a área).</p>
  <p class="stack label"><span>Python</span><span>SQL Server</span></p>
+ </div>
+ <div>
+ <p class="label" data-i18n="exp1.h3">Auditorias em escala</p>
+ <p class="hl-num" data-count="40" data-suffix="M+">40M+</p>
+ <p class="hl-text" data-i18n="exp1.d3">linhas auditadas ao migrar rotinas de planejado × executado de Power Query para Python em bases de 1M a 40M+ registros.</p>
+ <p class="stack label"><span>Python</span><span>SQL</span></p>
+ </div>
+ <div>
+ <p class="label" data-i18n="exp1.h4">Simulação e previsão</p>
+ <p class="hl-num" data-count="0.20" data-decimals="2">0,20</p>
+ <p class="hl-text" data-i18n="exp1.d4">WAPE preditivo reduzido de 0,44 (6 origens de backtest) ao reescrever o simulador de aulas práticas × tutores em Python/Marimo.</p>
+ <p class="stack label"><span>Python</span><span>Marimo</span></p>
+ </div>
+ <div>
+ <p class="label" data-i18n="exp1.h5">Alocação docente</p>
+ <p class="hl-num" data-count="200" data-prefix="~">~200</p>
+ <p class="hl-text" data-i18n="exp1.d5">docentes distribuídos em 350+ turmas/módulo em minutos via API FastAPI, solver OR-Tools CP-SAT e React/TypeScript (antes levava semanas).</p>
+ <p class="stack label"><span>FastAPI</span><span>OR-Tools</span><span>React</span><span>TypeScript</span></p>
  </div>
  </div>
  </div>
  <div class="row">
  <span class="label" data-i18n="exp2.when">2022 - 2025</span>
  <h3>Linoforte Móveis</h3>
- <p data-i18n="exp2.role">Operador Assistente. Acompanhamento de KPIs de produção e qualidade industrial, mapeamento de gargalos operacionais e melhorias de processo na fábrica.</p>
+ <p data-i18n="exp2.role">Operador Assistente. Parametrização CAD/CAM no software Libellula para programação e otimização de corte CNC (nesting), controle de qualidade e ajuste de parâmetros na bordagem para reduzir falhas e desperdício, monitoramento de KPIs produtivos e melhoria contínua de fluxo.</p>
  <span></span>
  </div>
  </div>
@@ -968,7 +981,7 @@
  <div class="row">
  <span class="label">2026 - 2030</span>
  <h3 data-i18n="edu1.h3">Engenharia de Software</h3>
- <p data-i18n="edu1.desc">Bacharelado, Uninter. Em andamento.</p>
+ <p data-i18n="edu1.desc">Bacharelado, Uninter. Em andamento (arquitetura, testes e sistemas de dados).</p>
  <span></span>
  </div>
  <div class="row">
@@ -986,13 +999,13 @@
  <div class="row">
  <span class="label">2026</span>
  <h3 data-i18n="edu3.h3">Ciência de Dados</h3>
- <p data-i18n="edu3.desc">Pós-graduação, UniCesumar.</p>
+ <p data-i18n="edu3.desc">Pós-graduação lato sensu, UniCesumar. Concluída (10/2026).</p>
  <span></span>
  </div>
  <div class="row">
  <span class="label">2021 - 2025</span>
  <h3 data-i18n="edu4.h3">Engenharia Civil</h3>
- <p data-i18n="edu4.desc">Bacharelado, FAI Faculdades Adamantinenses Integradas.</p>
+ <p data-i18n="edu4.desc">Bacharelado, FAI Faculdades Adamantinenses Integradas. Concluído.</p>
  <span></span>
  </div>
  </div>
@@ -1007,7 +1020,7 @@
  <a class="row row-email" href="mailto:guilhermerisson@icloud.com">
  <span class="label" data-i18n="contact.email">E-mail</span>
  <h3>guilhermerisson<wbr>@icloud.com</h3>
- <p data-i18n="contact.emailDesc">Aberto a oportunidades remotas no Brasil como Engenheiro de Software / Software Engineer (Full-Stack ou Backend).</p>
+ <p data-i18n="contact.emailDesc">Aberto a oportunidades como Engenheiro de Dados / Data Engineer / Analytics Engineer (Remoto no Brasil ou região de Navegantes/Itajaí – SC).</p>
  <span class="arrow" aria-hidden="true">→</span>
  </a>
  <a class="row" href="https://www.linkedin.com/in/guilhermerisson/">
@@ -1049,7 +1062,7 @@
  "intro.c1": "Telegram bot",
  "intro.c2": "Job platform",
  "intro.c3": "Instructor allocation",
- "top.role": "Software Engineer",
+ "top.role": "Data Engineer",
  "top.cvAria": "Download résumé (PDF)",
  "top.theme": "Toggle light and dark theme",
  "top.lang": "Language",
@@ -1057,29 +1070,29 @@
  "nav.proj": "Projects",
  "nav.exp": "Experience",
  "nav.contact": "Contact",
- "hero.status": "Software Engineer · Remote (Brazil)",
+ "hero.status": "Data Engineer · Remote (Brazil)",
  "hero.cv": "Download résumé (PDF)",
- "hero.optimizer": "Explore the optimizer",
- "hero.jobs": "Explore Job Hunters",
- "hero.m1": "instructors assigned per module at Vitru",
- "hero.m2": "classes per module at Vitru",
- "hero.m3": "checks on the student forecast",
- "hero.intro": "I build web applications, APIs, data systems, and applied AI in production. At Vitru Educação, I built the FastAPI, React, and OR-Tools system that cut scheduling ~200 instructors across 350+ classes from weeks in spreadsheets to minutes.",
+ "hero.vitru": "See Vitru impact",
+ "hero.optimizer": "Try live demo",
+ "hero.m1": "rows integrated in Vitru’s 2027 forecast",
+ "hero.m2": "automated checks before publishing",
+ "hero.m3": "instructors assigned across 350+ classes/module",
+ "hero.intro": "I design and maintain production data pipelines at scale, auditable architectures, data quality gates, and applied AI systems. At Vitru Educação, I built the 2027 student base pipeline (26M+ rows across Bronze/Silver/Gold layers with 50 automated checks) and the instructor allocation system cutting weeks in spreadsheets down to minutes.",
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
- "about.h2": "Software, Data<br>&amp; AI in production.",
- "about.p1": "At Vitru, I built and maintain in production an optimizer with FastAPI, React and OR-Tools that assigns about 200 instructors to more than 350 classes per module in minutes. I also built the pipeline that forecasts the 2027 student base: it brings together more than 26 million rows from academic and commercial sources, reprocesses only what changed and publishes only after passing 50 automated checks.",
- "about.p2": "In my own projects, I ship software for real users: Job Hunters (live job-matching SaaS with FastAPI, PostgreSQL/pgvector, and Next.js, 380 tests, and 21 ADRs), Social Dev (federated social network in a TypeScript monorepo with Next.js, Hono, PostgreSQL, and Docker), and Guia do Mercado (Telegram bot across 508 IBGE regions).",
+ "about.h2": "Data Engineering,<br>Software &amp; AI in production.",
+ "about.p1": "At Vitru Educação, I built the 2027 student base pipeline in Python, DuckDB, and Parquet (26M+ rows across Bronze/Silver/Gold layers, hash-based incremental caching, and 50 automated checks), the auditable SQL Server curriculum pipeline (6 layouts, 4 validation layers), audit migrations of 1M–40M+ rows from Power Query to Python, predictive WAPE reduction from 0.44 to 0.20, and the instructor allocation web system (FastAPI, OR-Tools, React/TS).",
+ "about.p2": "In personal projects, I focus on data quality, ingestion, and applied AI: Silent Data Defects (DuckDB/Parquet, 25x faster than ydata-profiling), Procurement Triage (17,860 PNCP notices in FastAPI/Docker), Job Hunters (~98k jobs across 649 sources with pgvector, 380 tests, 21 ADRs), and Guia do Mercado (316k weekly prices). This reliability mindset also builds on 3.5 years at Linoforte Móveis with Libellula CAD/CAM parameterization, CNC nesting, and quality control.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
- "proj.lede": "Six systems shipped for real use: APIs, data validation, optimization, bots, TypeScript monorepo and deployment. You can test two of them right here in the browser.",
+ "proj.lede": "Six systems across Data Engineering, data quality, optimization, and applied AI shipped for real use: auditable pipelines, APIs, data contracts, and modular architecture. You can test two right here in the browser.",
  "btn.code": "Code",
  "screen.try": "Click to try it",
  "screen.open": "Real interface, synthetic data",
  "screen.live": "Live product",
- "c1.cat": "Telegram bot",
+ "c1.cat": "Pipeline + Bot",
  "c1.status": "Live pilot",
- "c1.desc": "You send your shopping list in one message and the bot replies with the budget, typical and premium price of each item at supermarkets in your region. The list is shared: whoever is at the store checks off items and the total updates.",
+ "c1.desc": "Weekly Python + PostgreSQL/Supabase pipeline crawling and normalizing ~316k supermarket prices across 508 IBGE regions and 20 chains, powering real-time price tiers via a shared Telegram list.",
  "c1.m1": "IBGE regions with prices",
  "c1.m2": "prices per weekly crawl",
  "c1.m3": "supermarket chains",
@@ -1095,7 +1108,7 @@
  "c2.docs": "Docs",
  "c3.cat": "SaaS",
  "c3.status": "Live",
- "c3.desc": "I built Job Hunters to show why a job matches a résumé. It collects listings and links requirements to evidence from the candidate’s experience. In a fictional example, a role asks for FastAPI and the match highlights “built an enrollment API with FastAPI.”",
+ "c3.desc": "Data pipeline and AI matching platform: daily multi-source ingestion and deduplication of ~98k job listings across 649 sources, verifiable requirement extraction, PostgreSQL/pgvector semantic retrieval, and 380 automated tests (21 ADRs).",
  "c3.m1": "jobs from 649 sources in the Nov 2026 snapshot",
  "c3.m2": "automated tests",
  "c3.m3": "architecture ADRs",
@@ -1145,31 +1158,35 @@
  "exp.label": "03 / Experience",
  "exp.h2": "Experience.",
  "exp1.when": "2026 - present",
- "exp1.role": "Mid-level Data Analyst, Academic Planning. In practice, I build and maintain the systems below.",
- "exp1.h1": "Instructor allocation",
- "exp1.d1": "instructors assigned to more than 350 classes per module, in minutes. It used to take weeks in spreadsheets.",
- "exp1.h2": "2027 student base",
- "exp1.d2": "automated checks before the forecast is published, over more than 26 million rows from academic and commercial sources.",
- "exp1.h3": "Curriculum pipeline",
- "exp1.d3": "input layouts processed through 4 validation layers with an auditable history during the New Regulatory Framework transition (delivered and completed).",
+ "exp1.role": "Mid-level Data Analyst, Academic Planning. Focused on Data Engineering, process automation, and production decision systems.",
+ "exp1.h1": "2027 student base",
+ "exp1.d1": "rows integrated from 10+ sources across Bronze/Silver/Gold layers, with hash-based incremental caching and 50 automated checks before publishing.",
+ "exp1.h2": "Curriculum pipeline",
+ "exp1.d2": "input layouts processed through 4 validation layers with an auditable history during the New Regulatory Framework transition (delivered and completed).",
+ "exp1.h3": "Large-scale audits",
+ "exp1.d3": "rows audited by migrating planned-vs-actual checks from Power Query to Python across 1M–40M+ row datasets.",
+ "exp1.h4": "Simulation & forecast",
+ "exp1.d4": "predictive WAPE cut from 0.44 (6-origin backtest) by rewriting the lab-class vs. tutor capacity simulator in Python/Marimo.",
+ "exp1.h5": "Instructor allocation",
+ "exp1.d5": "instructors assigned across 350+ classes/module in minutes via FastAPI, OR-Tools CP-SAT, and React/TypeScript (previously weeks in spreadsheets).",
  "exp2.when": "2022 - 2025",
- "exp2.role": "Assistant Operator. Tracked production and quality KPIs, mapped factory bottlenecks, and helped adjust line workflows.",
+ "exp2.role": "Assistant Operator. CAD/CAM parameterization in Libellula software for CNC cutting optimization (nesting), line quality control and machine speed/calibration tuning during edge-banding to reduce defects and scrap, production KPI tracking, and continuous workflow improvement.",
  "edu.label": "04 / Education",
  "edu.h2": "Education.",
  "edu1.h3": "Software Engineering",
- "edu1.desc": "Bachelor's degree, Uninter. In progress.",
+ "edu1.desc": "Bachelor's degree, Uninter. In progress (architecture, testing, data systems).",
  "edu2.when": "09/2026 - 02/2027",
  "edu2.desc": "Professional program (360h), Data Science Academy. In progress.",
  "edu5.when": "In progress",
  "edu5.desc": "Cloud training program, Google Cloud.",
  "edu3.h3": "Data Science",
- "edu3.desc": "Postgraduate specialization, UniCesumar.",
+ "edu3.desc": "Postgraduate specialization, UniCesumar. Completed (10/2026).",
  "edu4.h3": "Civil Engineering",
- "edu4.desc": "Bachelor's degree, FAI Faculdades Adamantinenses Integradas.",
+ "edu4.desc": "Bachelor's degree, FAI Faculdades Adamantinenses Integradas. Completed.",
  "contact.label": "05 / Contact",
  "contact.h2": "Contact.",
  "contact.email": "Email",
- "contact.emailDesc": "Open to remote opportunities in Brazil as a Software Engineer (Full-Stack or Backend).",
+ "contact.emailDesc": "Open to Data Engineer / Analytics Engineer opportunities (Remote in Brazil or international remote).",
  "contact.cv": "Résumé (PDF)",
  "contact.cvFile": "cv-guilherme-risson-en.pdf",
  "footer.top": "Back to top ↑",
@@ -1182,7 +1199,7 @@
  "intro.c1": "Bot de Telegram",
  "intro.c2": "Plataforma de vacantes",
  "intro.c3": "Optimización docente",
- "top.role": "Software Engineer",
+ "top.role": "Ingeniero de Datos",
  "top.cvAria": "Descargar CV en PDF (inglés)",
  "top.theme": "Cambiar entre tema claro y oscuro",
  "top.lang": "Idioma",
@@ -1190,29 +1207,29 @@
  "nav.proj": "Proyectos",
  "nav.exp": "Experiencia",
  "nav.contact": "Contacto",
- "hero.status": "Software Engineer · Remoto (Brasil)",
+ "hero.status": "Ingeniero de Datos · Remoto (Brasil)",
  "hero.cv": "Descargar CV (PDF, inglés)",
- "hero.optimizer": "Ver el optimizador",
- "hero.jobs": "Explorar Job Hunters",
- "hero.m1": "docentes asignados por módulo en Vitru",
- "hero.m2": "clases por módulo en Vitru",
- "hero.m3": "verificaciones de la proyección de alumnos",
- "hero.intro": "Construyo aplicaciones web, APIs, sistemas de datos e IA aplicada en producción. En Vitru Educação creé el sistema en FastAPI, React y OR-Tools que redujo la asignación de ~200 docentes en 350+ clases de semanas en hojas de cálculo a minutos.",
+ "hero.vitru": "Ver entregas en Vitru",
+ "hero.optimizer": "Probar demo en vivo",
+ "hero.m1": "filas integradas en la proyección 2027 de Vitru",
+ "hero.m2": "verificaciones automáticas antes de publicar",
+ "hero.m3": "docentes asignados en 350+ clases por módulo",
+ "hero.intro": "Diseño y mantengo pipelines de datos a escala, arquitecturas auditables, calidad de datos y sistemas de IA aplicada en producción. En Vitru Educação construí el pipeline de la base de alumnos 2027 (26M+ filas en capas Bronze/Silver/Gold con 50 validaciones automáticas) y el sistema de asignación docente que redujo semanas en hojas de cálculo a minutos.",
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
- "about.h2": "Software, Datos<br>&amp; IA en producción.",
- "about.p1": "En Vitru, desarrollé y mantengo en producción un optimizador con FastAPI, React y OR-Tools que asigna cerca de 200 docentes a más de 350 clases por módulo en minutos. También construí el pipeline que proyecta la base de alumnos de 2027: reúne más de 26 millones de filas de fuentes académicas y comerciales, reprocesa solo lo que cambió y solo publica después de pasar 50 verificaciones automáticas.",
- "about.p2": "En proyectos propios publico software para uso real: Job Hunters (SaaS de vacantes con FastAPI, PostgreSQL/pgvector y Next.js, 380 pruebas y 21 ADRs), Social Dev (red social federada en monorepo TypeScript con Next.js, Hono, PostgreSQL y Docker) y Guia do Mercado (bot de Telegram en 508 regiones del IBGE).",
+ "about.h2": "Ingeniería de Datos,<br>Software e IA en producción.",
+ "about.p1": "En Vitru Educação construí el pipeline de la base de alumnos 2027 en Python, DuckDB y Parquet (26M+ filas en capas Bronze/Silver/Gold, caché incremental por hash y 50 verificaciones automáticas), el pipeline auditable de mallas curriculares en SQL Server (6 formatos, 4 capas de validación), la migración de auditorías de 1M a 40M+ filas de Power Query a Python, la reducción de WAPE de 0,44 a 0,20 y el sistema web de asignación docente (FastAPI, OR-Tools, React/TS).",
+ "about.p2": "En proyectos propios me enfoco en calidad, ingestión e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x más rápido que ydata-profiling), Procurement Triage (17.860 licitaciones del PNCP en FastAPI/Docker), Job Hunters (~98k vacantes de 649 fuentes con pgvector, 380 pruebas y 21 ADRs) y Guia do Mercado (316k precios/semana). Esta disciplina también parte de 3,5 años en Linoforte Móveis con parametrización CAD/CAM (Libellula), corte CNC y control de calidad.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
- "proj.lede": "Seis sistemas puestos en producción: APIs, validación de datos, optimización, bots, monorepo TypeScript y deploy. Dos de ellos los puedes probar aquí mismo, en el navegador.",
+ "proj.lede": "Seis sistemas de Ingeniería de Datos, calidad, optimización e IA aplicada en uso real: pipelines auditables, APIs, contratos de datos y arquitectura modular. Dos de ellos los puedes probar aquí mismo, en el navegador.",
  "btn.code": "Código",
  "screen.try": "Haz clic para probar",
  "screen.open": "Interfaz real, datos sintéticos",
  "screen.live": "Producto en línea",
- "c1.cat": "Bot de Telegram",
+ "c1.cat": "Pipeline + Bot",
  "c1.status": "Piloto en línea",
- "c1.desc": "Envías tu lista de compras en un mensaje y el bot responde con el precio económico, típico y premium de cada producto en los supermercados de tu región. La lista es compartida: quien está en la tienda marca lo que tomó y el total se actualiza.",
+ "c1.desc": "Pipeline semanal en Python + PostgreSQL/Supabase que recolecta y normaliza ~316 mil precios en 508 regiones del IBGE y 20 cadenas, sirviendo precios en tiempo real mediante listas compartidas en Telegram.",
  "c1.m1": "regiones del IBGE con precio",
  "c1.m2": "precios por recolección semanal",
  "c1.m3": "cadenas de supermercados",
@@ -1228,7 +1245,7 @@
  "c2.docs": "Docs",
  "c3.cat": "SaaS",
  "c3.status": "En línea",
- "c3.desc": "Creé Job Hunters para explicar por qué una vacante encaja con un currículum. La aplicación recoge anuncios y vincula requisitos con experiencia. En un ejemplo ficticio, un puesto pide FastAPI y se destaca «desarrollé una API de matrículas con FastAPI».",
+ "c3.desc": "Pipeline de datos y matching con IA: ingestión diaria y deduplicación multifuente de ~98 mil vacantes en 649 fuentes, extracción verificable de requisitos, búsqueda vectorial en PostgreSQL/pgvector y 380 pruebas automatizadas (21 ADRs).",
  "c3.m1": "vacantes de 649 fuentes en el registro de nov/2026",
  "c3.m2": "pruebas automatizadas",
  "c3.m3": "ADRs de arquitectura",
@@ -1278,31 +1295,35 @@
  "exp.label": "03 / Experiencia",
  "exp.h2": "Experiencia.",
  "exp1.when": "2026 - actual",
- "exp1.role": "Analista de Datos Pleno, Planificación Académica. En la práctica, desarrollo y mantengo los sistemas de abajo.",
- "exp1.h1": "Asignación docente",
- "exp1.d1": "docentes distribuidos en más de 350 clases por módulo, en minutos. Antes tomaba semanas en hojas de cálculo.",
- "exp1.h2": "Base de alumnos 2027",
- "exp1.d2": "verificaciones automáticas antes de publicar la proyección, sobre más de 26 millones de filas de fuentes académicas y comerciales.",
- "exp1.h3": "Mallas curriculares",
- "exp1.d3": "formatos de entrada procesados con 4 capas de validación e historial auditable durante la adecuación al Nuevo Marco Regulatorio (entregado y finalizado).",
+ "exp1.role": "Analista de Datos Pleno, Planificación Académica. Enfoque en Ingeniería de Datos, automatización de procesos y sistemas de decisión en producción.",
+ "exp1.h1": "Base de alumnos 2027",
+ "exp1.d1": "filas integradas de 10+ fuentes en capas Bronze/Silver/Gold, con caché incremental por hash y 50 verificaciones automáticas antes de publicar.",
+ "exp1.h2": "Mallas curriculares",
+ "exp1.d2": "formatos procesados con 4 capas de validación e historial auditable durante el Nuevo Marco Regulatorio (entregado y finalizado).",
+ "exp1.h3": "Auditorías a escala",
+ "exp1.d3": "filas auditadas al migrar rutinas de planeado × ejecutado de Power Query a Python en bases de 1M a 40M+ registros.",
+ "exp1.h4": "Simulación y pronóstico",
+ "exp1.d4": "WAPE predictivo reducido de 0,44 (6 orígenes de backtest) al reescribir el simulador de clases prácticas × tutores en Python/Marimo.",
+ "exp1.h5": "Asignación docente",
+ "exp1.d5": "docentes distribuidos en 350+ clases/módulo en minutos mediante API FastAPI, solver OR-Tools CP-SAT y React/TypeScript (antes tomaba semanas).",
  "exp2.when": "2022 - 2025",
- "exp2.role": "Operador Asistente. Seguimiento de KPIs de producción y calidad industrial, mapeo de cuellos de botella y mejoras de proceso en planta.",
+ "exp2.role": "Operador Asistente. Parametrización CAD/CAM en software Libellula para programación y optimización de corte CNC (nesting), control de calidad y ajuste de parámetros de máquina en el canteado para reducir fallas y desperdicio, seguimiento de KPIs productivos y mejora continua de flujo.",
  "edu.label": "04 / Formación",
  "edu.h2": "Formación.",
  "edu1.h3": "Ingeniería de Software",
- "edu1.desc": "Grado, Uninter. En curso.",
+ "edu1.desc": "Grado, Uninter. En curso (arquitectura, pruebas y sistemas de datos).",
  "edu2.when": "09/2026 - 02/2027",
  "edu2.desc": "Programa (360h), Data Science Academy. En curso.",
  "edu5.when": "En curso",
  "edu5.desc": "Programa de formación en Cloud, Google Cloud.",
  "edu3.h3": "Ciencia de Datos",
- "edu3.desc": "Posgrado, UniCesumar.",
+ "edu3.desc": "Posgrado, UniCesumar. Completado (10/2026).",
  "edu4.h3": "Ingeniería Civil",
- "edu4.desc": "Grado, FAI Faculdades Adamantinenses Integradas.",
+ "edu4.desc": "Grado, FAI Faculdades Adamantinenses Integradas. Completado.",
  "contact.label": "05 / Contacto",
  "contact.h2": "Contacto.",
  "contact.email": "Correo",
- "contact.emailDesc": "Abierto a oportunidades remotas en Brasil como Software Engineer (Full-Stack o Backend).",
+ "contact.emailDesc": "Abierto a oportunidades como Ingeniero de Datos / Data Engineer / Analytics Engineer (Remoto en Brasil o región de Navegantes/Itajaí – SC).",
  "contact.cv": "Currículum en PDF (inglés)",
  "contact.cvFile": "cv-guilherme-risson-en.pdf",
  "footer.top": "Volver arriba ↑",
@@ -1311,6 +1332,11 @@
 
  const HTML_LANG = { pt: "pt-BR", en: "en", es: "es" };
  const LOCALE = { pt: "pt-BR", en: "en-US", es: "es-ES" };
+ const PAGE_TITLE = {
+  pt: "Guilherme Risson · Engenheiro de Dados (Data Engineer)",
+  en: "Guilherme Risson · Data Engineer",
+  es: "Guilherme Risson · Ingeniero de Datos (Data Engineer)"
+ };
  const textNodes = document.querySelectorAll("[data-i18n]");
  const altNodes = document.querySelectorAll("[data-i18n-alt]");
  const hrefNodes = document.querySelectorAll("[data-i18n-href]");
@@ -1330,6 +1356,7 @@
  hrefNodes.forEach((el) => { el.setAttribute("href", dict[el.dataset.i18nHref] ?? I18N.pt[el.dataset.i18nHref]); });
  ariaNodes.forEach((el) => { el.setAttribute("aria-label", dict[el.dataset.i18nAria] ?? I18N.pt[el.dataset.i18nAria]); });
  document.documentElement.lang = HTML_LANG[lang];
+ document.title = PAGE_TITLE[lang] || PAGE_TITLE.pt;
  select.value = lang;
  }
 
@@ -1412,17 +1439,34 @@
  tick();
  }
 
- const seen = new IntersectionObserver((entries) => {
- for (const e of entries) {
- if (!e.isIntersecting) continue;
- e.target.classList.add("in");
- e.target.querySelectorAll("[data-count]").forEach(count);
- const pipe = e.target.querySelector(".screen-pipeline");
- if (pipe) runPipeline(pipe);
- seen.unobserve(e.target);
+ let revealsActive = false;
+ function revealElement(el) {
+  if (el.classList.contains("in")) return;
+  el.classList.add("in");
+  el.querySelectorAll("[data-count]").forEach(count);
+  const pipe = el.querySelector(".screen-pipeline");
+  if (pipe) runPipeline(pipe);
+  seen.unobserve(el);
  }
- }, { threshold: 0.18 });
- const observeReveals = () => document.querySelectorAll(".reveal").forEach((el) => seen.observe(el));
+ const seen = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+   if (e.isIntersecting) revealElement(e.target);
+  }
+ }, { threshold: 0.05 });
+ function revealVisibleOrPassed() {
+  if (!revealsActive) return;
+  const limit = innerHeight * 0.96;
+  document.querySelectorAll(".reveal:not(.in)").forEach((el) => {
+   if (el.getBoundingClientRect().top < limit) revealElement(el);
+  });
+ }
+ const observeReveals = () => {
+  revealsActive = true;
+  document.querySelectorAll(".reveal").forEach((el) => seen.observe(el));
+  revealVisibleOrPassed();
+ };
+ addEventListener("scroll", revealVisibleOrPassed, { passive: true });
+ addEventListener("hashchange", () => requestAnimationFrame(revealVisibleOrPassed));
  if (document.documentElement.classList.contains("intro-pending")) {
   addEventListener("portfolio:intro-ready", observeReveals, { once: true });
  } else observeReveals();
