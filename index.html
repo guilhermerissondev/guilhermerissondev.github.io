@@ -694,7 +694,7 @@
  <h2 class="reveal" data-i18n="about.h2">Engenharia de Dados,<br>Software &amp; IA em produção.</h2>
  <div class="cols reveal">
  <p data-i18n="about.p1">Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 em Python, DuckDB e Parquet (26M+ linhas em camadas Bronze/Silver/Gold, cache incremental por hash e 50 checagens automáticas), o pipeline auditável de matrizes curriculares em SQL Server (6 layouts e 4 camadas de validação), a migração de auditorias de 1M a 40M+ linhas de Power Query para Python, a redução do WAPE preditivo de 0,44 para 0,20 e o sistema web de alocação docente (FastAPI, OR-Tools e React/TS).</p>
- <p data-i18n="about.p2">Nos projetos próprios, foco em qualidade, ingestão e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x mais rápido que ydata-profiling), Procurement Triage (17.860 editais do PNCP em FastAPI/Docker), Job Hunters (~98 mil vagas de 649 fontes com pgvector, 380 testes e 21 ADRs) e Guia do Mercado (316 mil preços/semana). Essa disciplina vem também de 3,5 anos na Linoforte Móveis com parametrização CAD/CAM (Libellula), corte CNC e controle de qualidade.</p>
+ <p data-i18n="about.p2">Nos projetos próprios, foco em qualidade, ingestão e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x mais rápido que ydata-profiling), Procurement Triage (17.860 editais do PNCP em FastAPI/Docker) e Guia do Mercado (316 mil preços/semana). Essa disciplina vem também de 3,5 anos na Linoforte Móveis com parametrização CAD/CAM (Libellula), corte CNC e controle de qualidade.</p>
  </div>
  <p class="stack label">
  <span>Python</span><span>SQL</span><span>DuckDB</span><span>Parquet</span><span>PostgreSQL</span><span>SQL Server</span><span>Docker</span><span>GCP</span><span>GitHub Actions</span><span>pytest</span><span>FastAPI</span><span>pgvector</span><span>OR-Tools</span><span>LLM / RAG</span><span>TypeScript</span><span>React</span>
@@ -706,7 +706,7 @@
  <p class="label reveal" data-i18n="proj.label">02 / Projetos</p>
  <div class="body">
  <h2 class="reveal" data-i18n="proj.h2">Feitos de<br>ponta a ponta.</h2>
- <p class="lede reveal" data-i18n="proj.lede">Seis sistemas de Engenharia de Dados, qualidade, otimização e IA aplicada em uso real: pipelines auditáveis, APIs, contratos de dados e arquitetura modular. Dois deles você testa aqui mesmo, no navegador.</p>
+ <p class="lede reveal" data-i18n="proj.lede">Cinco sistemas de Engenharia de Dados, qualidade, otimização e IA aplicada em uso real: pipelines auditáveis, APIs, contratos de dados e arquitetura modular. Dois deles você testa aqui mesmo, no navegador.</p>
 
  <div class="cases">
 
@@ -800,31 +800,9 @@
   </a>
  </article>
 
- <article class="case reveal" id="job-hunters">
-  <div class="case-text">
-   <p class="label case-cat"><span>04</span> <span data-i18n="c3.cat">SaaS</span> <span class="badge" data-i18n="c3.status">No ar</span></p>
-   <h3>Job Hunters</h3>
-   <p class="case-desc" data-i18n="c3.desc">Pipeline de dados e matching com IA: coleta diária e deduplicação multi-fonte de ~98 mil vagas em 649 fontes, extração verificável de requisitos, busca vetorial em PostgreSQL/pgvector e 380 testes automatizados (21 ADRs).</p>
-   <dl class="metrics">
-    <div><dt data-count="98" data-prefix="~" data-suffix=" mil" data-suffix-en="k">~98 mil</dt><dd data-i18n="c3.m1">vagas de 649 fontes no registro de nov/2026</dd></div>
-    <div><dt data-count="380">380</dt><dd data-i18n="c3.m2">testes automatizados</dd></div>
-    <div><dt data-count="21">21</dt><dd data-i18n="c3.m3">ADRs de arquitetura</dd></div>
-   </dl>
-   <p class="stack label"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>pgvector</span><span>LLM</span><span>GitHub Actions</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="https://job-hunters-ebon.vercel.app"><span data-i18n="c3.live">Abrir o produto</span> <span aria-hidden="true">→</span></a>
-   </div>
-  </div>
-  <a class="screen screen-scroll" href="https://job-hunters-ebon.vercel.app" aria-label="Abrir o Job Hunters">
-   <span class="screen-bar"><i></i><i></i><i></i><span>job-hunters-ebon.vercel.app</span></span>
-   <span class="screen-view"><img src="img/job-hunters.webp" width="1200" height="2250" loading="lazy" alt="Página do Job Hunters: vagas encontradas, agentes de coleta, carreira e currículo"></span>
-   <span class="screen-cta label" data-i18n="screen.live">Produto no ar</span>
-  </a>
- </article>
-
  <article class="case reveal" id="guia-do-mercado">
   <div class="case-text">
-   <p class="label case-cat"><span>05</span> <span data-i18n="c1.cat">Pipeline + Bot</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
+   <p class="label case-cat"><span>04</span> <span data-i18n="c1.cat">Pipeline + Bot</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
    <h3>Guia do Mercado</h3>
    <p class="case-desc" data-i18n="c1.desc">Pipeline semanal em Python + PostgreSQL/Supabase que coleta e normaliza ~316 mil preços em 508 regiões do IBGE e 20 redes, servindo faixas de preço em tempo real por lista compartilhada no Telegram.</p>
    <dl class="metrics">
@@ -848,7 +826,7 @@
 
  <article class="case reveal" id="social-dev">
   <div class="case-text">
-   <p class="label case-cat"><span>06</span> <span data-i18n="c6.cat">Código aberto</span> <span class="badge" data-i18n="c6.status">Monorepo modular</span></p>
+   <p class="label case-cat"><span>05</span> <span data-i18n="c6.cat">Código aberto</span> <span class="badge" data-i18n="c6.status">Monorepo modular</span></p>
    <h3>Social Dev</h3>
    <p class="case-desc" data-i18n="c6.desc">Rede social federada para desenvolvedores em monorepo TypeScript. Backend em Hono, frontend em Next.js e React, PostgreSQL com Drizzle ORM, testes integrados em banco real via Testcontainers, E2E com Playwright e CI no GitHub Actions.</p>
    <dl class="metrics">
@@ -1041,10 +1019,10 @@
  "about.label": "01 / About",
  "about.h2": "Data Engineering,<br>Software &amp; AI in production.",
  "about.p1": "At Vitru Educação, I built the 2027 student base pipeline in Python, DuckDB, and Parquet (26M+ rows across Bronze/Silver/Gold layers, hash-based incremental caching, and 50 automated checks), the auditable SQL Server curriculum pipeline (6 layouts, 4 validation layers), audit migrations of 1M–40M+ rows from Power Query to Python, predictive WAPE reduction from 0.44 to 0.20, and the instructor allocation web system (FastAPI, OR-Tools, React/TS).",
- "about.p2": "In personal projects, I focus on data quality, ingestion, and applied AI: Silent Data Defects (DuckDB/Parquet, 25x faster than ydata-profiling), Procurement Triage (17,860 PNCP notices in FastAPI/Docker), Job Hunters (~98k jobs across 649 sources with pgvector, 380 tests, 21 ADRs), and Guia do Mercado (316k weekly prices). This reliability mindset also builds on 3.5 years at Linoforte Móveis with Libellula CAD/CAM parameterization, CNC nesting, and quality control.",
+ "about.p2": "In personal projects, I focus on data quality, ingestion, and applied AI: Silent Data Defects (DuckDB/Parquet, 25x faster than ydata-profiling), Procurement Triage (17,860 PNCP notices in FastAPI/Docker), and Guia do Mercado (316k weekly prices). This reliability mindset also builds on 3.5 years at Linoforte Móveis with Libellula CAD/CAM parameterization, CNC nesting, and quality control.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
- "proj.lede": "Six systems across Data Engineering, data quality, optimization, and applied AI shipped for real use: auditable pipelines, APIs, data contracts, and modular architecture. You can test two right here in the browser.",
+ "proj.lede": "Five systems across Data Engineering, data quality, optimization, and applied AI shipped for real use: auditable pipelines, APIs, data contracts, and modular architecture. You can test two right here in the browser.",
  "btn.code": "Code",
  "screen.try": "Click to try it",
  "screen.open": "Real interface, synthetic data",
@@ -1065,13 +1043,6 @@
  "c2.m3": "offers and 222 instructors",
  "c2.live": "Open the app",
  "c2.docs": "Docs",
- "c3.cat": "SaaS",
- "c3.status": "Live",
- "c3.desc": "Data pipeline and AI matching platform: daily multi-source ingestion and deduplication of ~98k job listings across 649 sources, verifiable requirement extraction, PostgreSQL/pgvector semantic retrieval, and 380 automated tests (21 ADRs).",
- "c3.m1": "jobs from 649 sources in the Nov 2026 snapshot",
- "c3.m2": "automated tests",
- "c3.m3": "architecture ADRs",
- "c3.live": "Open the product",
  "c4.cat": "Data quality",
  "c4.status": "Open source",
  "c4.aria": "Animation of the data validation pipeline",
@@ -1171,10 +1142,10 @@
  "about.label": "01 / Sobre mí",
  "about.h2": "Ingeniería de Datos,<br>Software e IA en producción.",
  "about.p1": "En Vitru Educação construí el pipeline de la base de alumnos 2027 en Python, DuckDB y Parquet (26M+ filas en capas Bronze/Silver/Gold, caché incremental por hash y 50 verificaciones automáticas), el pipeline auditable de mallas curriculares en SQL Server (6 formatos, 4 capas de validación), la migración de auditorías de 1M a 40M+ filas de Power Query a Python, la reducción de WAPE de 0,44 a 0,20 y el sistema web de asignación docente (FastAPI, OR-Tools, React/TS).",
- "about.p2": "En proyectos propios me enfoco en calidad, ingestión e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x más rápido que ydata-profiling), Procurement Triage (17.860 licitaciones del PNCP en FastAPI/Docker), Job Hunters (~98k vacantes de 649 fuentes con pgvector, 380 pruebas y 21 ADRs) y Guia do Mercado (316k precios/semana). Esta disciplina también parte de 3,5 años en Linoforte Móveis con parametrización CAD/CAM (Libellula), corte CNC y control de calidad.",
+ "about.p2": "En proyectos propios me enfoco en calidad, ingestión e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x más rápido que ydata-profiling), Procurement Triage (17.860 licitaciones del PNCP en FastAPI/Docker) y Guia do Mercado (316k precios/semana). Esta disciplina también parte de 3,5 años en Linoforte Móveis con parametrización CAD/CAM (Libellula), corte CNC y control de calidad.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
- "proj.lede": "Seis sistemas de Ingeniería de Datos, calidad, optimización e IA aplicada en uso real: pipelines auditables, APIs, contratos de datos y arquitectura modular. Dos de ellos los puedes probar aquí mismo, en el navegador.",
+ "proj.lede": "Cinco sistemas de Ingeniería de Datos, calidad, optimización e IA aplicada en uso real: pipelines auditables, APIs, contratos de datos y arquitectura modular. Dos de ellos los puedes probar aquí mismo, en el navegador.",
  "btn.code": "Código",
  "screen.try": "Haz clic para probar",
  "screen.open": "Interfaz real, datos sintéticos",
@@ -1195,13 +1166,6 @@
  "c2.m3": "ofertas y 222 docentes",
  "c2.live": "Abrir la aplicación",
  "c2.docs": "Docs",
- "c3.cat": "SaaS",
- "c3.status": "En línea",
- "c3.desc": "Pipeline de datos y matching con IA: ingestión diaria y deduplicación multifuente de ~98 mil vacantes en 649 fuentes, extracción verificable de requisitos, búsqueda vectorial en PostgreSQL/pgvector y 380 pruebas automatizadas (21 ADRs).",
- "c3.m1": "vacantes de 649 fuentes en el registro de nov/2026",
- "c3.m2": "pruebas automatizadas",
- "c3.m3": "ADRs de arquitectura",
- "c3.live": "Abrir el producto",
  "c4.cat": "Calidad de datos",
  "c4.status": "Código abierto",
  "c4.aria": "Animación del pipeline de validación",
