@@ -693,11 +693,11 @@
  <div class="body">
  <h2 class="reveal" data-i18n="about.h2">Engenharia de Dados,<br>Software &amp; IA em produção.</h2>
  <div class="cols reveal">
- <p data-i18n="about.p1">Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 em Python, DuckDB e Parquet (26M+ linhas em camadas Bronze/Silver/Gold, cache incremental por hash e 50 checagens automáticas), o pipeline auditável de matrizes curriculares em SQL Server (6 layouts e 4 camadas de validação), a migração de auditorias de 1M a 40M+ linhas de Power Query para Python, a redução do WAPE preditivo de 0,44 para 0,20 e o sistema web de alocação docente (FastAPI, OR-Tools e React/TS).</p>
+ <p data-i18n="about.p1">Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 em Python, DuckDB e Parquet (26M+ linhas em camadas Bronze/Silver/Gold, cache incremental por hash, 50 checagens automáticas e integração ao Power BI e painel em Streamlit), o pipeline auditável de matrizes curriculares em SQL Server (6 layouts e 4 camadas de validação), a migração de auditorias de 1M a 40M+ linhas de Power Query para Python, a redução do WAPE preditivo de 0,44 para 0,20 e o sistema web de alocação docente (FastAPI, OR-Tools e React/TS).</p>
  <p data-i18n="about.p2">Nos projetos próprios, foco em qualidade, ingestão e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x mais rápido que ydata-profiling), Procurement Triage (17.860 editais do PNCP em FastAPI/Docker), Regulatory RAG Eval (294 normativos do BACEN, MRR de 0,361 para 0,644) e Guia do Mercado (316 mil preços/semana). Essa disciplina vem também de 3,5 anos na Linoforte Móveis com parametrização CAD/CAM (Libellula), corte CNC e controle de qualidade.</p>
  </div>
  <p class="stack label">
- <span>Python</span><span>SQL</span><span>DuckDB</span><span>Parquet</span><span>PostgreSQL</span><span>SQL Server</span><span>Docker</span><span>GCP</span><span>GitHub Actions</span><span>pytest</span><span>FastAPI</span><span>pgvector</span><span>OR-Tools</span><span>LLM / RAG</span><span>TypeScript</span><span>React</span>
+ <span>Python</span><span>SQL</span><span>DuckDB</span><span>Parquet</span><span>PostgreSQL</span><span>SQL Server</span><span>Power BI</span><span>Streamlit</span><span>Docker</span><span>GCP</span><span>GitHub Actions</span><span>pytest</span><span>FastAPI</span><span>pgvector</span><span>OR-Tools</span><span>LLM / RAG</span><span>TypeScript</span><span>React</span>
  </p>
  </div>
 </section>
@@ -911,8 +911,8 @@
  <div>
  <p class="label" data-i18n="exp1.h1">Base de alunos 2027</p>
  <p class="hl-num" data-count="26" data-suffix="M+">26M+</p>
- <p class="hl-text" data-i18n="exp1.d1">linhas integradas de 10+ fontes em camadas Bronze/Silver/Gold, com cache incremental por hash e 50 checagens automáticas antes da publicação.</p>
- <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span></p>
+ <p class="hl-text" data-i18n="exp1.d1">linhas integradas de 10+ fontes em camadas Bronze/Silver/Gold, com cache incremental por hash, 50 checagens automáticas e integração ao Power BI e painel em Streamlit.</p>
+ <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>Power BI</span><span>Streamlit</span></p>
  </div>
  <div>
  <p class="label" data-i18n="exp1.h2">Matrizes curriculares</p>
@@ -943,7 +943,7 @@
  <div class="row">
  <span class="label" data-i18n="exp2.when">2022 - 2025</span>
  <h3>Linoforte Móveis</h3>
- <p data-i18n="exp2.role">Operador Assistente. Parametrização CAD/CAM no software Libellula para programação e otimização de corte CNC (nesting), controle de qualidade e ajuste de parâmetros na bordagem para reduzir falhas e desperdício, monitoramento de KPIs produtivos e melhoria contínua de fluxo.</p>
+ <p data-i18n="exp2.role">Operador Assistente. Parametrização CAD/CAM no software Libellula (milhares de peças) para programação e otimização de corte CNC (nesting), controle de qualidade e ajuste de parâmetros na bordagem para reduzir falhas e desperdício, monitoramento de KPIs produtivos em Excel e melhoria contínua de fluxo.</p>
  <span></span>
  </div>
  </div>
@@ -1051,7 +1051,7 @@
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
  "about.h2": "Data Engineering,<br>Software &amp; AI in production.",
- "about.p1": "At Vitru Educação, I built the 2027 student base pipeline in Python, DuckDB, and Parquet (26M+ rows across Bronze/Silver/Gold layers, hash-based incremental caching, and 50 automated checks), the auditable SQL Server curriculum pipeline (6 layouts, 4 validation layers), audit migrations of 1M–40M+ rows from Power Query to Python, predictive WAPE reduction from 0.44 to 0.20, and the instructor allocation web system (FastAPI, OR-Tools, React/TS).",
+ "about.p1": "At Vitru Educação, I built the 2027 student base pipeline in Python, DuckDB, and Parquet (26M+ rows across Bronze/Silver/Gold layers, hash-based incremental caching, 50 automated checks, and Power BI + Streamlit dashboard integration), the auditable SQL Server curriculum pipeline (6 layouts, 4 validation layers), audit migrations of 1M–40M+ rows from Power Query to Python, predictive WAPE reduction from 0.44 to 0.20, and the instructor allocation web system (FastAPI, OR-Tools, React/TS).",
  "about.p2": "In personal projects, I focus on data quality, ingestion, and applied AI: Silent Data Defects (DuckDB/Parquet, 25x faster than ydata-profiling), Procurement Triage (17,860 PNCP notices in FastAPI/Docker), Regulatory RAG Eval (294 BACEN regulations, MRR 0.361 to 0.644), and Guia do Mercado (316k weekly prices). This reliability mindset also builds on 3.5 years at Linoforte Móveis with Libellula CAD/CAM parameterization, CNC nesting, and quality control.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
@@ -1137,7 +1137,7 @@
  "exp1.when": "2026 - present",
  "exp1.role": "Mid-level Data Analyst, Academic Planning. Focused on Data Engineering, process automation, and production decision systems.",
  "exp1.h1": "2027 student base",
- "exp1.d1": "rows integrated from 10+ sources across Bronze/Silver/Gold layers, with hash-based incremental caching and 50 automated checks before publishing.",
+ "exp1.d1": "rows integrated from 10+ sources across Bronze/Silver/Gold layers, with hash-based incremental caching, 50 automated checks, and Power BI + Streamlit dashboard integration.",
  "exp1.h2": "Curriculum pipeline",
  "exp1.d2": "input layouts processed through 4 validation layers with an auditable history during the New Regulatory Framework transition (delivered and completed).",
  "exp1.h3": "Large-scale audits",
@@ -1147,7 +1147,7 @@
  "exp1.h5": "Instructor allocation",
  "exp1.d5": "instructors assigned across 350+ classes/module in minutes via FastAPI, OR-Tools CP-SAT, and React/TypeScript (previously weeks in spreadsheets).",
  "exp2.when": "2022 - 2025",
- "exp2.role": "Assistant Operator. CAD/CAM parameterization in Libellula software for CNC cutting optimization (nesting), line quality control and machine speed/calibration tuning during edge-banding to reduce defects and scrap, production KPI tracking, and continuous workflow improvement.",
+ "exp2.role": "Assistant Operator. CAD/CAM parameterization in Libellula software (thousands of parts) for CNC cutting optimization (nesting), line quality control and machine speed/calibration tuning during edge-banding to reduce defects and scrap, production KPI tracking in Excel, and continuous workflow improvement.",
  "edu.label": "04 / Education",
  "edu.h2": "Education.",
  "edu1.h3": "Software Engineering",
@@ -1188,7 +1188,7 @@
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
  "about.h2": "Ingeniería de Datos,<br>Software e IA en producción.",
- "about.p1": "En Vitru Educação construí el pipeline de la base de alumnos 2027 en Python, DuckDB y Parquet (26M+ filas en capas Bronze/Silver/Gold, caché incremental por hash y 50 verificaciones automáticas), el pipeline auditable de mallas curriculares en SQL Server (6 formatos, 4 capas de validación), la migración de auditorías de 1M a 40M+ filas de Power Query a Python, la reducción de WAPE de 0,44 a 0,20 y el sistema web de asignación docente (FastAPI, OR-Tools, React/TS).",
+ "about.p1": "En Vitru Educação construí el pipeline de la base de alumnos 2027 en Python, DuckDB y Parquet (26M+ filas en capas Bronze/Silver/Gold, caché incremental por hash, 50 verificaciones automáticas e integración con Power BI y panel en Streamlit), el pipeline auditable de mallas curriculares en SQL Server (6 formatos, 4 capas de validación), la migración de auditorías de 1M a 40M+ filas de Power Query a Python, la reducción de WAPE de 0,44 a 0,20 y el sistema web de asignación docente (FastAPI, OR-Tools, React/TS).",
  "about.p2": "En proyectos propios me enfoco en calidad, ingestión e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x más rápido que ydata-profiling), Procurement Triage (17.860 licitaciones del PNCP en FastAPI/Docker), Regulatory RAG Eval (294 normativas del BACEN, MRR de 0,361 a 0,644) y Guia do Mercado (316k precios/semana). Esta disciplina también parte de 3,5 años en Linoforte Móveis con parametrización CAD/CAM (Libellula), corte CNC y control de calidad.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
@@ -1274,7 +1274,7 @@
  "exp1.when": "2026 - actual",
  "exp1.role": "Analista de Datos Pleno, Planificación Académica. Enfoque en Ingeniería de Datos, automatización de procesos y sistemas de decisión en producción.",
  "exp1.h1": "Base de alumnos 2027",
- "exp1.d1": "filas integradas de 10+ fuentes en capas Bronze/Silver/Gold, con caché incremental por hash y 50 verificaciones automáticas antes de publicar.",
+ "exp1.d1": "filas integradas de 10+ fuentes en capas Bronze/Silver/Gold, con caché incremental por hash, 50 verificaciones automáticas e integración con Power BI y panel en Streamlit.",
  "exp1.h2": "Mallas curriculares",
  "exp1.d2": "formatos procesados con 4 capas de validación e historial auditable durante el Nuevo Marco Regulatorio (entregado y finalizado).",
  "exp1.h3": "Auditorías a escala",
@@ -1284,7 +1284,7 @@
  "exp1.h5": "Asignación docente",
  "exp1.d5": "docentes distribuidos en 350+ clases/módulo en minutos mediante API FastAPI, solver OR-Tools CP-SAT y React/TypeScript (antes tomaba semanas).",
  "exp2.when": "2022 - 2025",
- "exp2.role": "Operador Asistente. Parametrización CAD/CAM en software Libellula para programación y optimización de corte CNC (nesting), control de calidad y ajuste de parámetros de máquina en el canteado para reducir fallas y desperdicio, seguimiento de KPIs productivos y mejora continua de flujo.",
+ "exp2.role": "Operador Asistente. Parametrización CAD/CAM en software Libellula (miles de piezas) para programación y optimización de corte CNC (nesting), control de calidad y ajuste de parámetros de máquina en el canteado para reducir fallas y desperdicio, seguimiento de KPIs productivos en Excel y mejora continua de flujo.",
  "edu.label": "04 / Formación",
  "edu.h2": "Formación.",
  "edu1.h3": "Ingeniería de Software",
