@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guilherme Risson · Engenheiro de Dados (Data Engineer)</title>
-<meta name="description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines em escala, qualidade de dados e IA aplicada em produção com Python, SQL, DuckDB, PostgreSQL, Docker e GCP. Remoto (Brasil).">
+<meta name="description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines ETL/ELT em escala, arquitetura medalhão, qualidade e contratos de dados em produção com Python, SQL, DuckDB, Parquet, PostgreSQL, SQL Server, Docker, GCP e CI/CD. Remoto (Brasil).">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://guilhermerissondev.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Guilherme Risson · Engenheiro de Dados (Data Engineer)">
-<meta property="og:description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines em escala, qualidade de dados e IA aplicada em produção com Python, SQL, DuckDB, PostgreSQL, Docker e GCP.">
+<meta property="og:description" content="Engenheiro de Dados (Data Engineer) · Software-First. Pipelines ETL/ELT em escala, arquitetura medalhão, qualidade e contratos de dados em produção com Python, SQL, DuckDB, Parquet, PostgreSQL, SQL Server, Docker, GCP e CI/CD.">
 <meta property="og:url" content="https://guilhermerissondev.github.io/">
 <meta property="og:image" content="https://guilhermerissondev.github.io/og/portfolio.png">
 <meta property="og:image:width" content="1200">
@@ -314,6 +314,11 @@
  overflow-wrap: break-word;
  }
  .row-email h3 { font-size: clamp(23px, 2.7vw, 37px); }
+ #contato .row { grid-template-columns: 96px minmax(0, 1fr) minmax(0, 260px) 24px; gap: 22px; }
+ #contato .row h3 { font-size: clamp(24px, 2.3vw, 36px); white-space: nowrap; }
+ #contato .row-email h3 { font-size: clamp(19px, 1.9vw, 30px); white-space: nowrap; }
+ .row-group { padding: 14px var(--pad); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
+ .row-group .label { grid-column: 1 / -1; color: var(--ink); }
  .row p { margin: 0; font-size: 13px; line-height: 1.45; }
  .row .arrow { font-size: 18px; text-align: right; }
 
@@ -369,6 +374,8 @@
  .cols { grid-template-columns: 1fr; gap: 20px; }
 
  .row { grid-template-columns: minmax(0, 1fr) 24px; gap: 10px 16px; padding: 24px var(--pad); }
+ #contato .row { grid-template-columns: minmax(0, 1fr) 24px; gap: 10px 16px; }
+ #contato .row h3, #contato .row-email h3 { white-space: normal; overflow-wrap: anywhere; }
  .row > :not(.arrow) { grid-column: 1; }
  .row .arrow { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
 
@@ -666,8 +673,8 @@
  <p class="label status"><i aria-hidden="true"></i><span data-i18n="hero.status">Engenheiro de Dados · Remoto (Brasil)</span></p>
  <h1><span class="line"><span>Guilherme</span></span><span class="line"><span>Risson</span></span></h1>
  <div class="hero-foot">
- <p class="intro" data-i18n="hero.intro">Projeto e mantenho pipelines de dados em escala, arquiteturas auditáveis, qualidade de dados e sistemas com IA em produção. Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 (26M+ linhas em camadas Bronze/Silver/Gold com 50 validações automáticas) e o sistema de alocação docente que passou semanas em planilhas para minutos.</p>
- <p class="label hero-stack">Python · SQL · DuckDB · Parquet · PostgreSQL · SQL Server · Docker · GCP · CI/CD · LLMs / RAG</p>
+ <p class="intro" data-i18n="hero.intro">Projeto e mantenho pipelines ETL/ELT em escala, arquiteturas medalhão auditáveis, qualidade e contratos de dados em produção. Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 (26M+ linhas em Bronze/Silver/Gold com 50 validações automáticas) e o sistema de alocação docente que reduziu semanas em planilhas para minutos.</p>
+ <p class="label hero-stack">Python · SQL · ETL/ELT · DuckDB · Parquet · PostgreSQL · SQL Server · Docker · GCP · CI/CD · Data Quality</p>
  <div class="actions">
  <a class="btn btn-primary" href="#experiencia" data-i18n="hero.vitru">Ver entregas na Vitru</a>
  <a class="btn" href="#teacher-allocation" data-i18n="hero.optimizer">Testar demo ao vivo</a>
@@ -691,7 +698,7 @@
 <section id="sobre">
  <p class="label reveal" data-i18n="about.label">01 / Sobre</p>
  <div class="body">
- <h2 class="reveal" data-i18n="about.h2">Engenharia de Dados,<br>Software &amp; IA em produção.</h2>
+ <h2 class="reveal" data-i18n="about.h2">Engenharia de Dados,<br>Pipelines &amp; Qualidade em produção.</h2>
  <div class="cols reveal">
  <p data-i18n="about.p1">Na Vitru Educação, arquitetei o pipeline da base de alunos 2027 em Python, DuckDB e Parquet (26M+ linhas em camadas Bronze/Silver/Gold, agendamento diário/por ciclo, cache por hash, 50 checagens automáticas e consumo pelo time em Power BI e painel Streamlit), o pipeline auditável de matrizes curriculares em SQL Server (100+ cursos, 400+ matrizes, 6 layouts e 4 camadas de validação), a implantação do controle automatizado de qualidade de dados no setor com migração de auditorias de 1M a 40M+ linhas de Power Query para Python, a redução do WAPE preditivo de 0,44 para 0,20 e o sistema web de alocação docente (FastAPI, OR-Tools e React/TS, operado pelos gestores via contrato de dados em 6 módulos rodados, base do orçamento 2027).</p>
  <p data-i18n="about.p2">Nos projetos próprios, foco em qualidade, ingestão e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x mais rápido que ydata-profiling), Procurement Triage (17.860 editais do PNCP em FastAPI/Docker), Regulatory RAG Eval (294 normativos do BACEN, MRR de 0,361 para 0,644) e Guia do Mercado (316 mil preços/semana). Essa disciplina vem também de 3,5 anos na Linoforte Móveis com parametrização CAD/CAM (Libellula), corte CNC e controle de qualidade.</p>
@@ -706,7 +713,7 @@
  <p class="label reveal" data-i18n="proj.label">02 / Projetos</p>
  <div class="body">
  <h2 class="reveal" data-i18n="proj.h2">Feitos de<br>ponta a ponta.</h2>
- <p class="lede reveal" data-i18n="proj.lede">Seis sistemas de Engenharia de Dados, qualidade, otimização e IA aplicada em uso real: pipelines auditáveis, APIs, contratos de dados e arquitetura modular. Dois deles você testa aqui mesmo, no navegador.</p>
+ <p class="lede reveal" data-i18n="proj.lede">Seis sistemas de Engenharia de Dados, qualidade, ingestão e otimização em uso real: pipelines auditáveis, APIs, contratos de dados e CI/CD. Dois deles você testa aqui mesmo, no navegador.</p>
 
  <div class="cases">
 
@@ -714,13 +721,13 @@
   <div class="case-text">
    <p class="label case-cat"><span>01</span> <span data-i18n="c4.cat">Qualidade de dados</span> <span class="badge" data-i18n="c4.status">Código aberto</span></p>
    <h3>Silent Data Defects</h3>
-   <p class="case-desc" data-i18n="c4.desc">Validador de qualidade de dados em DuckDB e Parquet que ranqueia defeitos pelo impacto real na decisão e emite contratos YAML auto-verificados para bloquear regressões silenciosas em CI.</p>
+   <p class="case-desc" data-i18n="c4.desc">Validador de qualidade de dados em DuckDB e Parquet que ranqueia defeitos pelo impacto real na decisão e emite contratos YAML auto-verificados para bloquear regressões silenciosas.</p>
    <dl class="metrics">
     <div><dt data-count="25" data-suffix="x">25x</dt><dd data-i18n="c4.m1">mais rápido que ydata-profiling em 5M linhas</dd></div>
     <div><dt data-count="24" data-suffix="x">24x</dt><dd data-i18n="c4.m2">menos memória no benchmark 5M×26</dd></div>
     <div><dt data-count="100" data-suffix="%">100%</dt><dd data-i18n="c4.m3">precisão e recall em 14 defeitos injetados</dd></div>
    </dl>
-   <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>YAML</span><span>pytest</span></p>
+   <p class="stack label"><span>Python</span><span>DuckDB</span><span>Parquet</span><span>YAML</span></p>
    <div class="actions">
     <a class="btn btn-primary" href="https://github.com/guilhermerissondev/silent-data-defects"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
    </div>
@@ -743,17 +750,41 @@
   </div>
  </article>
 
+ <article class="case reveal" id="guia-do-mercado">
+  <div class="case-text">
+   <p class="label case-cat"><span>02</span> <span data-i18n="c1.cat">Pipeline + Bot</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
+   <h3>Guia do Mercado</h3>
+   <p class="case-desc" data-i18n="c1.desc">Pipeline semanal em Python + PostgreSQL/Supabase que coleta e normaliza ~316 mil preços em 508 regiões do IBGE e 20 redes, servindo faixas de preço em tempo real por lista compartilhada no Telegram.</p>
+   <dl class="metrics">
+    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
+    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
+    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
+   </dl>
+   <p class="stack label"><span>Python</span><span>PostgreSQL</span><span>Supabase</span><span>pg_cron</span><span>TypeScript</span><span>grammY</span></p>
+   <div class="actions">
+    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
+    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
+    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
+   </div>
+  </div>
+  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
+   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
+   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
+   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
+  </a>
+ </article>
+
  <article class="case reveal" id="procurement-triage">
   <div class="case-text">
-   <p class="label case-cat"><span>02</span> <span data-i18n="c5.cat">API FastAPI</span> <span class="badge" data-i18n="c5.status">61 testes em CI</span></p>
+   <p class="label case-cat"><span>03</span> <span data-i18n="c5.cat">Pipeline &amp; API</span> <span class="badge" data-i18n="c5.status">61 testes em CI</span></p>
    <h3>Procurement Triage Service</h3>
-   <p class="case-desc" data-i18n="c5.desc">API de triagem em FastAPI e Docker sobre 17.860 editais do PNCP. Extrai campos estruturados com citação exata do texto original (96,7% de cobertura) e prioriza a fila de revisão por valor esperado.</p>
+   <p class="case-desc" data-i18n="c5.desc">Pipeline de ingestão, validação textual (96,7% de cobertura literal) e API FastAPI/Docker sobre 17.860 editais do PNCP, priorizando a fila de revisão por valor esperado com 61 testes em CI.</p>
    <dl class="metrics">
     <div><dt data-count="17860">17.860</dt><dd data-i18n="c5.m1">editais do PNCP processados</dd></div>
     <div><dt data-count="96.7" data-decimals="1" data-suffix="%">96,7%</dt><dd data-i18n="c5.m2">cobertura textual verificada</dd></div>
     <div><dt data-count="12.1" data-decimals="1" data-suffix=" s">12,1 s</dt><dd data-i18n="c5.m3">latência p50 (US$ 0,028/edital)</dd></div>
    </dl>
-   <p class="stack label"><span>Python</span><span>FastAPI</span><span>Docker</span><span>Gemini API</span><span>pytest</span><span>GitHub Actions</span></p>
+   <p class="stack label"><span>Python</span><span>FastAPI</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span><span>Gemini API</span></p>
    <div class="actions">
     <a class="btn btn-primary" href="https://github.com/guilhermerissondev/procurement-triage-service"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
    </div>
@@ -778,9 +809,9 @@
 
  <article class="case reveal" id="teacher-allocation">
   <div class="case-text">
-   <p class="label case-cat"><span>03</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
+   <p class="label case-cat"><span>04</span> <span data-i18n="c2.cat">Código aberto</span> <span class="badge" data-i18n="c2.status">Em produção na Vitru</span></p>
    <h3>Teacher Allocation Optimizer</h3>
-   <p class="case-desc" data-i18n="c2.desc">Desenvolvi a API em FastAPI que recebe a planilha, valida os dados e aciona o OR-Tools. Por exemplo, um docente disponível apenas de manhã não pode cobrir uma turma à noite. O resultado mostra as alocações e as ofertas descobertas para a equipe revisar.</p>
+   <p class="case-desc" data-i18n="c2.desc">Desenvolvi a API em FastAPI que recebe a planilha, valida o contrato de dados e aciona o OR-Tools. Por exemplo, um docente disponível apenas de manhã não pode cobrir uma turma à noite. O resultado mostra as alocações e as ofertas descobertas para a equipe revisar.</p>
    <dl class="metrics">
     <div><dt data-count="93.8" data-decimals="1" data-suffix="%">93,8%</dt><dd data-i18n="c2.m1">das ofertas cobertas na base de demonstração</dd></div>
     <div><dt data-count="2.2" data-decimals="1" data-suffix=" s">2,2 s</dt><dd data-i18n="c2.m2">para a solução ótima</dd></div>
@@ -802,15 +833,15 @@
 
  <article class="case reveal" id="regulatory-rag">
   <div class="case-text">
-   <p class="label case-cat"><span>04</span> <span data-i18n="c3.cat">Avaliação de RAG</span> <span class="badge" data-i18n="c3.status">47 testes em CI</span></p>
+   <p class="label case-cat"><span>05</span> <span data-i18n="c3.cat">Dados regulatórios</span> <span class="badge" data-i18n="c3.status">47 testes em CI</span></p>
    <h3>Regulatory RAG Eval</h3>
-   <p class="case-desc" data-i18n="c3.desc">Harness determinístico de avaliação RAG e busca híbrida (BM25 + embeddings E5 com fusão RRF) sobre 294 normativos do BACEN sobre Pix. Audita vigência por artigo para bloquear os 44,6% de normas revogadas antes da geração.</p>
+   <p class="case-desc" data-i18n="c3.desc">Pipeline de auditoria de vigência por artigo e avaliação determinística de busca híbrida (BM25 + embeddings E5 com fusão RRF) sobre 294 normativos do BACEN sobre Pix, filtrando os 44,6% de normas revogadas antes da geração.</p>
    <dl class="metrics">
     <div><dt data-count="294">294</dt><dd data-i18n="c3.m1">normativos do BACEN (6.360 chunks)</dd></div>
     <div><dt data-count="0.644" data-decimals="3">0,644</dt><dd data-i18n="c3.m2">MRR híbrido (de 0,361 no BM25)</dd></div>
     <div><dt data-count="47">47</dt><dd data-i18n="c3.m3">testes automatizados em pytest</dd></div>
    </dl>
-   <p class="stack label"><span>Python</span><span>BM25</span><span>Embeddings (E5)</span><span>RRF</span><span>Gemini API</span><span>pytest</span></p>
+   <p class="stack label"><span>Python</span><span>BM25</span><span>Embeddings (E5)</span><span>RRF</span><span>pytest</span><span>Gemini API</span></p>
    <div class="actions">
     <a class="btn btn-primary" href="https://github.com/guilhermerissondev/regulatory-rag-eval"><span data-i18n="btn.code">Código</span> <span aria-hidden="true">→</span></a>
    </div>
@@ -831,30 +862,6 @@
     </div>
    </div>
   </div>
- </article>
-
- <article class="case reveal" id="guia-do-mercado">
-  <div class="case-text">
-   <p class="label case-cat"><span>05</span> <span data-i18n="c1.cat">Pipeline + Bot</span> <span class="badge badge-pilot" data-i18n="c1.status">Piloto no ar</span></p>
-   <h3>Guia do Mercado</h3>
-   <p class="case-desc" data-i18n="c1.desc">Pipeline semanal em Python + PostgreSQL/Supabase que coleta e normaliza ~316 mil preços em 508 regiões do IBGE e 20 redes, servindo faixas de preço em tempo real por lista compartilhada no Telegram.</p>
-   <dl class="metrics">
-    <div><dt data-count="508">508</dt><dd data-i18n="c1.m1">regiões do IBGE com preço</dd></div>
-    <div><dt data-count="316" data-suffix=" mil" data-suffix-en="k">316 mil</dt><dd data-i18n="c1.m2">preços por coleta semanal</dd></div>
-    <div><dt data-count="20">20</dt><dd data-i18n="c1.m3">redes de supermercado</dd></div>
-   </dl>
-   <p class="stack label"><span>Python</span><span>PostgreSQL</span><span>Supabase</span><span>pg_cron</span><span>TypeScript</span><span>grammY</span></p>
-   <div class="actions">
-    <a class="btn btn-primary" href="demo/guia-do-mercado/"><span data-i18n="c1.live">Testar o bot ao vivo</span> <span aria-hidden="true">→</span></a>
-    <a class="btn" href="https://github.com/guilhermerissondev/guia-do-mercado" data-i18n="btn.code">Código</a>
-    <a class="btn" href="https://guilhermerissondev.github.io/guia-do-mercado/" data-i18n="c1.site">Site</a>
-   </div>
-  </div>
-  <a class="screen" href="demo/guia-do-mercado/" aria-label="Abrir a demo do Guia do Mercado">
-   <span class="screen-bar"><i></i><i></i><i></i><span>demo / guia-do-mercado</span></span>
-   <span class="screen-view"><img src="img/guia-do-mercado.webp" width="1200" height="750" loading="lazy" alt="Demo do bot: lista com 4 itens, botões E, T e P e o total estimado"></span>
-   <span class="screen-cta label" data-i18n="screen.try">Clique para testar</span>
-  </a>
  </article>
 
  <article class="case reveal" id="social-dev">
@@ -956,16 +963,25 @@
  <h2 class="reveal" data-i18n="edu.h2">Formação.</h2>
  <div class="rows reveal">
  <div class="row">
+ <span class="label">2026</span>
+ <h3 data-i18n="edu3.h3">Ciência de Dados</h3>
+ <p data-i18n="edu3.desc">Pós-graduação lato sensu, UniCesumar. Concluída (10/2026).</p>
+ <span></span>
+ </div>
+ <div class="row">
  <span class="label">2026 - 2030</span>
  <h3 data-i18n="edu1.h3">Engenharia de Software</h3>
  <p data-i18n="edu1.desc">Bacharelado, Uninter. Em andamento (arquitetura, testes e sistemas de dados).</p>
  <span></span>
  </div>
  <div class="row">
- <span class="label" data-i18n="edu2.when">09/2026 - 02/2027</span>
- <h3>AI Software Engineer 4.0</h3>
- <p data-i18n="edu2.desc">Formação (360h), Data Science Academy. Em andamento.</p>
+ <span class="label">2021 - 2025</span>
+ <h3 data-i18n="edu4.h3">Engenharia Civil</h3>
+ <p data-i18n="edu4.desc">Bacharelado, FAI Faculdades Adamantinenses Integradas. Concluído.</p>
  <span></span>
+ </div>
+ <div class="row row-group">
+ <span class="label" data-i18n="edu.certsLabel">Certificações &amp; Programas em andamento</span>
  </div>
  <div class="row">
  <span class="label" data-i18n="edu5.when">Em andamento</span>
@@ -974,15 +990,9 @@
  <span></span>
  </div>
  <div class="row">
- <span class="label">2026</span>
- <h3 data-i18n="edu3.h3">Ciência de Dados</h3>
- <p data-i18n="edu3.desc">Pós-graduação lato sensu, UniCesumar. Concluída (10/2026).</p>
- <span></span>
- </div>
- <div class="row">
- <span class="label">2021 - 2025</span>
- <h3 data-i18n="edu4.h3">Engenharia Civil</h3>
- <p data-i18n="edu4.desc">Bacharelado, FAI Faculdades Adamantinenses Integradas. Concluído.</p>
+ <span class="label" data-i18n="edu2.when">Prev. 02/2027</span>
+ <h3>AI Software Engineer 4.0</h3>
+ <p data-i18n="edu2.desc">Formação (360h), Data Science Academy. Em andamento.</p>
  <span></span>
  </div>
  </div>
@@ -1047,15 +1057,15 @@
  "hero.m1": "rows integrated in Vitru’s 2027 forecast",
  "hero.m2": "automated checks before publishing",
  "hero.m3": "instructors assigned across 350+ classes/module",
- "hero.intro": "I design and maintain production data pipelines at scale, auditable architectures, data quality gates, and applied AI systems. At Vitru Educação, I built the 2027 student base pipeline (26M+ rows across Bronze/Silver/Gold layers with 50 automated checks) and the instructor allocation system cutting weeks in spreadsheets down to minutes.",
+ "hero.intro": "I design and maintain scalable ETL/ELT pipelines, auditable Medallion architectures, data quality gates, and data contracts in production. At Vitru Educação, I built the 2027 student base pipeline (26M+ rows across Bronze/Silver/Gold layers with 50 automated checks) and the instructor allocation system cutting weeks in spreadsheets down to minutes.",
  "hero.alt": "Portrait of Guilherme Risson",
  "about.label": "01 / About",
- "about.h2": "Data Engineering,<br>Software &amp; AI in production.",
+ "about.h2": "Data Engineering,<br>Pipelines &amp; Quality in production.",
  "about.p1": "At Vitru Educação, I built the 2027 student base pipeline in Python, DuckDB, and Parquet (26M+ rows across Bronze/Silver/Gold layers, scheduled daily/per cycle with hash caching, 50 automated checks, and team consumption in Power BI and a Streamlit dashboard), the auditable SQL Server curriculum pipeline (100+ programs, 400+ curricula, 6 layouts, 4 validation layers), automated data quality controls introduced in the department via 1M–40M+ row audit migrations from Power Query to Python, predictive WAPE reduction from 0.44 to 0.20, and the instructor allocation web system (FastAPI, OR-Tools, React/TS, self-served by managers via data contracts across 6 modules backing the 2027 budget).",
  "about.p2": "In personal projects, I focus on data quality, ingestion, and applied AI: Silent Data Defects (DuckDB/Parquet, 25x faster than ydata-profiling), Procurement Triage (17,860 PNCP notices in FastAPI/Docker), Regulatory RAG Eval (294 BACEN regulations, MRR 0.361 to 0.644), and Guia do Mercado (316k weekly prices). This reliability mindset also builds on 3.5 years at Linoforte Móveis with Libellula CAD/CAM parameterization, CNC nesting, and quality control.",
  "proj.label": "02 / Projects",
  "proj.h2": "Built<br>end to end.",
- "proj.lede": "Six systems across Data Engineering, data quality, optimization, and applied AI shipped for real use: auditable pipelines, APIs, data contracts, and modular architecture. You can test two right here in the browser.",
+ "proj.lede": "Six systems across Data Engineering, data quality, ingestion, and optimization shipped for real use: auditable pipelines, APIs, data contracts, and CI/CD. You can test two right here in the browser.",
  "btn.code": "Code",
  "screen.try": "Click to try it",
  "screen.open": "Real interface, synthetic data",
@@ -1076,10 +1086,10 @@
  "c2.m3": "offers and 222 instructors",
  "c2.live": "Open the app",
  "c2.docs": "Docs",
- "c3.cat": "RAG evaluation",
+ "c3.cat": "Regulatory data",
  "c3.status": "47 CI tests",
  "c3.aria": "Animation of the RAG evaluation harness",
- "c3.desc": "Deterministic RAG evaluation harness and hybrid retrieval (BM25 + E5 embeddings with RRF fusion) over 294 BACEN Pix regulations. Audits validity per article to flag the 44.6% revoked rules before generation.",
+ "c3.desc": "Article-level validity audit pipeline and deterministic hybrid retrieval evaluation (BM25 + E5 embeddings with RRF fusion) over 294 BACEN Pix regulations, filtering the 44.6% revoked rules before generation.",
  "c3.m1": "BACEN regulations (6,360 chunks)",
  "c3.m2": "hybrid MRR (up from 0.361 BM25)",
  "c3.m3": "automated pytest tests",
@@ -1093,7 +1103,7 @@
  "c4.cat": "Data quality",
  "c4.status": "Open source",
  "c4.aria": "Animation of the data validation pipeline",
- "c4.desc": "DuckDB and Parquet data quality validator that ranks defects by real decision impact and emits self-verified YAML contracts to block silent regressions in CI.",
+ "c4.desc": "DuckDB and Parquet data quality validator that ranks defects by real decision impact and emits self-verified YAML contracts to block silent regressions.",
  "c4.m1": "faster than ydata-profiling on 5M rows",
  "c4.m2": "less memory on the 5M×26 benchmark",
  "c4.m3": "precision & recall on 14 injected defects",
@@ -1104,10 +1114,10 @@
  "c4.s5": "blocks regressions in CI",
  "c4.claim": "Verified YAML contract",
  "c4.source": "25x faster · 24x less RAM",
- "c5.cat": "FastAPI API",
+ "c5.cat": "Pipeline &amp; API",
  "c5.status": "61 CI tests",
  "c5.aria": "Animation of the tender triage pipeline",
- "c5.desc": "FastAPI and Docker triage API over 17,860 PNCP public-tender notices. Extracts structured fields with exact source-text citations (96.7% coverage) and prioritizes review queues by expected value.",
+ "c5.desc": "Ingestion, text-verification (96.7% literal coverage), and FastAPI/Docker triage API over 17,860 PNCP public-tender notices, prioritizing review queues by expected value with 61 CI tests.",
  "c5.m1": "PNCP tender notices processed",
  "c5.m2": "verified source-text coverage",
  "c5.m3": "p50 latency ($0.028/notice)",
@@ -1152,7 +1162,8 @@
  "edu.h2": "Education.",
  "edu1.h3": "Software Engineering",
  "edu1.desc": "Bachelor's degree, Uninter. In progress (architecture, testing, data systems).",
- "edu2.when": "09/2026 - 02/2027",
+ "edu.certsLabel": "Certifications &amp; Programs in progress",
+ "edu2.when": "Est. 02/2027",
  "edu2.desc": "Professional program (360h), Data Science Academy. In progress.",
  "edu5.when": "In progress",
  "edu5.desc": "Cloud training program, Google Cloud.",
@@ -1163,7 +1174,7 @@
  "contact.label": "05 / Contact",
  "contact.h2": "Contact.",
  "contact.email": "Email",
- "contact.emailDesc": "Open to Data Engineer / Analytics Engineer opportunities (Remote in Brazil or international remote).",
+ "contact.emailDesc": "Open to Data Engineer / Analytics Engineer opportunities (Remote in Brazil).",
  "contact.cv": "Résumé (PDF)",
  "contact.cvFile": "cv-guilherme-risson-en.pdf",
  "footer.top": "Back to top ↑",
@@ -1184,15 +1195,15 @@
  "hero.m1": "filas integradas en la proyección 2027 de Vitru",
  "hero.m2": "verificaciones automáticas antes de publicar",
  "hero.m3": "docentes asignados en 350+ clases por módulo",
- "hero.intro": "Diseño y mantengo pipelines de datos a escala, arquitecturas auditables, calidad de datos y sistemas de IA aplicada en producción. En Vitru Educação construí el pipeline de la base de alumnos 2027 (26M+ filas en capas Bronze/Silver/Gold con 50 validaciones automáticas) y el sistema de asignación docente que redujo semanas en hojas de cálculo a minutos.",
+ "hero.intro": "Diseño y mantengo pipelines ETL/ELT a escala, arquitecturas medallón auditables, calidad y contratos de datos en producción. En Vitru Educação construí el pipeline de la base de alumnos 2027 (26M+ filas en capas Bronze/Silver/Gold con 50 validaciones automáticas) y el sistema de asignación docente que redujo semanas en hojas de cálculo a minutos.",
  "hero.alt": "Retrato de Guilherme Risson",
  "about.label": "01 / Sobre mí",
- "about.h2": "Ingeniería de Datos,<br>Software e IA en producción.",
+ "about.h2": "Ingeniería de Datos,<br>Pipelines y Calidad en producción.",
  "about.p1": "En Vitru Educação construí el pipeline de la base de alumnos 2027 en Python, DuckDB y Parquet (26M+ filas en capas Bronze/Silver/Gold, programación diaria/por ciclo, caché por hash, 50 verificaciones automáticas y consumo del equipo en Power BI y panel en Streamlit), el pipeline auditable de mallas curriculares en SQL Server (100+ carreras, 400+ mallas, 6 formatos y 4 capas de validación), la implementación del control automatizado de calidad de datos en el área migrando auditorías de 1M a 40M+ filas de Power Query a Python, la reducción de WAPE de 0,44 a 0,20 y el sistema web de asignación docente (FastAPI, OR-Tools, React/TS, operado por gestores mediante contrato de datos en 6 módulos ejecutados para el presupuesto 2027).",
  "about.p2": "En proyectos propios me enfoco en calidad, ingestión e IA aplicada: Silent Data Defects (DuckDB/Parquet, 25x más rápido que ydata-profiling), Procurement Triage (17.860 licitaciones del PNCP en FastAPI/Docker), Regulatory RAG Eval (294 normativas del BACEN, MRR de 0,361 a 0,644) y Guia do Mercado (316k precios/semana). Esta disciplina también parte de 3,5 años en Linoforte Móveis con parametrización CAD/CAM (Libellula), corte CNC y control de calidad.",
  "proj.label": "02 / Proyectos",
  "proj.h2": "Hechos de<br>punta a punta.",
- "proj.lede": "Seis sistemas de Ingeniería de Datos, calidad, optimización e IA aplicada en uso real: pipelines auditables, APIs, contratos de datos y arquitectura modular. Dos de ellos los puedes probar aquí mismo, en el navegador.",
+ "proj.lede": "Seis sistemas de Ingeniería de Datos, calidad, ingestión y optimización en uso real: pipelines auditables, APIs, contratos de datos y CI/CD. Dos de ellos los puedes probar aquí mismo, en el navegador.",
  "btn.code": "Código",
  "screen.try": "Haz clic para probar",
  "screen.open": "Interfaz real, datos sintéticos",
@@ -1213,10 +1224,10 @@
  "c2.m3": "ofertas y 222 docentes",
  "c2.live": "Abrir la aplicación",
  "c2.docs": "Docs",
- "c3.cat": "Evaluación de RAG",
+ "c3.cat": "Datos regulatorios",
  "c3.status": "47 tests en CI",
  "c3.aria": "Animación del harness de evaluación RAG",
- "c3.desc": "Harness determinístico de evaluación RAG y búsqueda híbrida (BM25 + embeddings E5 con fusión RRF) sobre 294 normativas del BACEN sobre Pix. Audita vigencia por artículo para bloquear el 44,6% de normas revogadas antes de la generación.",
+ "c3.desc": "Pipeline de auditoría de vigencia por artículo y evaluación determinística de búsqueda híbrida (BM25 + embeddings E5 con fusión RRF) sobre 294 normativas del BACEN sobre Pix, filtrando el 44,6% de normas revogadas antes de la generación.",
  "c3.m1": "normativas del BACEN (6.360 chunks)",
  "c3.m2": "MRR híbrido (desde 0,361 en BM25)",
  "c3.m3": "pruebas automatizadas en pytest",
@@ -1230,7 +1241,7 @@
  "c4.cat": "Calidad de datos",
  "c4.status": "Código abierto",
  "c4.aria": "Animación del pipeline de validación",
- "c4.desc": "Validador de calidad de datos en DuckDB y Parquet que clasifica defectos por impacto en la decisión y emite contratos YAML autoverificados para bloquear regresiones silenciosas en CI.",
+ "c4.desc": "Validador de calidad de datos en DuckDB y Parquet que clasifica defectos por impacto en la decisión y emite contratos YAML autoverificados para bloquear regresiones silenciosas.",
  "c4.m1": "más rápido que ydata-profiling en 5M filas",
  "c4.m2": "menos memoria en el benchmark 5M×26",
  "c4.m3": "precisión y recall en 14 defectos inyectados",
@@ -1241,10 +1252,10 @@
  "c4.s5": "bloquea regresiones en CI",
  "c4.claim": "Contrato YAML verificado",
  "c4.source": "25x más rápido · 24x menos RAM",
- "c5.cat": "API FastAPI",
+ "c5.cat": "Pipeline y API",
  "c5.status": "61 tests en CI",
  "c5.aria": "Animación del pipeline de triaje",
- "c5.desc": "API de triaje en FastAPI y Docker sobre 17.860 licitaciones del PNCP. Extrae campos estructurados con citas exactas del texto original (96,7% de cobertura) y prioriza la cola por valor esperado.",
+ "c5.desc": "Pipeline de ingestión, validación textual (96,7% de cobertura literal) y API FastAPI/Docker sobre 17.860 licitaciones del PNCP, priorizando la cola por valor esperado con 61 pruebas en CI.",
  "c5.m1": "licitaciones del PNCP procesadas",
  "c5.m2": "cobertura textual verificada",
  "c5.m3": "latencia p50 (US$ 0,028/pliego)",
@@ -1289,7 +1300,8 @@
  "edu.h2": "Formación.",
  "edu1.h3": "Ingeniería de Software",
  "edu1.desc": "Grado, Uninter. En curso (arquitectura, pruebas y sistemas de datos).",
- "edu2.when": "09/2026 - 02/2027",
+ "edu.certsLabel": "Certificaciones y Programas en curso",
+ "edu2.when": "Est. 02/2027",
  "edu2.desc": "Programa (360h), Data Science Academy. En curso.",
  "edu5.when": "En curso",
  "edu5.desc": "Programa de formación en Cloud, Google Cloud.",
